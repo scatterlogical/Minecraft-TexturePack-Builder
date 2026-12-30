@@ -1,3 +1,19 @@
+# Builder v1.8.2
+
+Remove the temporary Athena test overlay before using this build. Keep the existing Cache.
+Close Minecraft and run `Build.cmd --install` for the Full max stack. With the same active stack,
+`Build.cmd --refresh` updates the two generated packs only. Reload with F3+T after success.
+Installation and refresh remain explicit. The optional bee world pack is generated separately.
+
+The default profile is Full. Max defaults to flat fallback, model atlas sharing, all geometry,
+all GUI routes and extended bee tint. Fusion flattening stays off. Use `--no-flat-connected`,
+`--geometry off`, `--gui-atlas off` or `--bee-tint off` to opt out. Other remap modes retain
+their earlier defaults. Skipping runtime routes also disables implicit geometry and bee generation.
+
+Atlas sharing now follows Athena's blockstate fallback even when an upper pack supplies a plain state.
+Redirected bindings get explicit Athena definitions. Existing definitions, including intentional empty
+overrides, still take priority. Check Chisel and Chipped in the gallery, including adjacent blocks.
+
 # Builder v1.8.1
 
 Extract over v1.8, keeping Cache. Close Minecraft and repeat the previous build with --install.
@@ -110,7 +126,7 @@ Inspect AtlasCoverage.csv and RuntimeRemaining.csv in Generated/full or Generate
 
 ### Productive Bees world datapack
 
-Bee tint defaults to off. The builder only generates a pack when it finds matching definitions, renderers and
+Max defaults to extended bee tint. The builder only generates a pack when it finds matching definitions, renderers and
 ATM10 base layers. Both --install and --refresh leave all saves and server files alone.
 
 - `--bee-tint safe` accepts the three explicit colors. Up to 37 species use this route.
@@ -142,7 +158,7 @@ The optional species stay in RuntimeRemaining.csv until their in-game use is est
 
 ## Geometry trials from v1.6
 
-Geometry remains opt-in. Use the same cache as before.
+Max defaults to all geometry. Use the same cache as before.
 Neither trial adds a mod, a new download source or image processing. The existing max pack stack is required.
 Run these commands from the extracted ResourcePacks folder. With the Full generated pair already active, use
 
@@ -162,9 +178,9 @@ For a build in the output directory only, omit --refresh and --install.
 
 | --geometry choice | What changes | Measured additions per profile |
 |---|---|---:|
-| off (default) | No additional geometry | 0 |
+| off | No additional geometry | 0 |
 | matched | Ars Elemancy, Not Enough Glyphs and Gate Zero | 40 |
-| all | Matched plus Oritech and Cataclysm | 135 |
+| all (max default) | Matched plus Oritech and Cataclysm | 135 |
 
 To return to v1.5, repeat your command with `--geometry off --gui-atlas off`. Keep runtime remaps enabled.
 The older `--skip-runtime` switch also removes v1.5 runtime work and requires both geometry and bee tint off.
@@ -210,13 +226,13 @@ Choose build, install or refresh last.
 
 For the most coverage, add `--flat-fusion` to the command above. This gives up connected edges on affected
 Rechiseled and Rechiseled Create models. Leave that switch off to retain the Fusion variants. To preserve
-original joins wherever there is no matching connected donor, omit both flat switches.
+original joins wherever there is no matching connected donor, use --no-flat-connected and omit --flat-fusion.
 The default target is `%APPDATA%\PrismLauncher\instances\Scatternauts - Development\minecraft`.
 Use `--instance "D:\Prism\instances\Scatternauts - Development\minecraft"` for another location.
 The Prism instance parent is accepted. The launchers resolve relative paths from their own folder.
 
 Use `--profile lite` for the 64x stack. Use `--profile both` to build both profiles without installing.
-Omitting install and refresh writes only the local output and cache. Standard remains the default.
+Omitting install and refresh writes only the local output and cache. Max is the default.
 For Linux from this folder, run
 
 ```sh
@@ -412,7 +428,7 @@ This is a standalone dev build. No capture script or deployment script has chang
 python ResourcePacks\Build.py --instance "D:\Prism\instances\Scatternauts - Development" --profile both --remaps max
 ```
 
-Add --flat-connected if the gallery test favours flat faces. Use --output to change the staging root. A future
+Use --no-flat-connected to disable flat fallback. Use --output to change the staging root. A future
 deployment integration can consume each generated resourcepacks folder and its LoadOrder.json in the respective
 Full or Lite client group. Keep the groups exclusive and keep the generated visual files out of server mods.
 Commit the ResourcePacks source folder only after dev verification. Cache, Donors and Generated are ignored here.

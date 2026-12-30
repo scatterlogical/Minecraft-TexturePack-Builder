@@ -753,7 +753,7 @@ def build_profile(instance, profile_name, profile, cache, output_root, bundle, o
         write_json(work / "LoadOrder.json", {"profile": profile_name, "resolution": resolution,
                    "resourcePacks": order, "incompatibleResourcePacks": [item["filename"] for item in pack_records
                                                                         if not item["compatible"]]})
-        report = {"builder": "Scatternauts ResourcePacks v1.8.1", "profile": profile_name, "resolution": resolution,
+        report = {"builder": "Scatternauts ResourcePacks v1.8.2", "profile": profile_name, "resolution": resolution,
                   "donors": donor_details, "flat_connected": bool(flat_archives and use_flat),
                   "extended_donors": [entry for path, entry in extended], "skipped_donors": omitted,
                   "remaps": mode, "patches": [{key: item[key] for key in
@@ -938,25 +938,25 @@ def refresh(instance, built, cache):
     print(f"Updated the active generated pack pair. Reload with F3+T. Backups: {backup}")
 
 
-def main():
+def parse_arguments(arguments=None):
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--instance", type=Path, help="Prism instance folder or its minecraft directory.")
     parser.add_argument("--profile", choices=["full", "lite", "both"], default="full")
-    parser.add_argument("--remaps", choices=["exact", "standard", "wide", "all", "max"], default="standard",
-                        help="Max adds experimental remaps and optional downloads to all.")
+    parser.add_argument("--remaps", choices=["exact", "standard", "wide", "all", "max"], default="max",
+                        help="Max (default) adds experimental remaps and optional downloads to all.")
     parser.add_argument("--atlas-sharing", choices=("off", "safe", "model"), default=None,
                         help="Share repeated block/item sprites through model JSON (default: model for max). "
                              "Safe restricts sharing to decor families; off preserves previous aliases.")
-    parser.add_argument("--geometry", choices=("off", "matched", "all"), default="off",
-                        help="With max, adapt armor, books and Gate Zero. All adds Oritech and Cataclysm trials.")
+    parser.add_argument("--geometry", choices=("off", "matched", "all"), default=None,
+                        help="With max (default all), adapt armor, books and Gate Zero. All adds Oritech and Cataclysm trials.")
     parser.add_argument("--gui-atlas", choices=("off", "regions", "all"), default="all",
                         help="Max only. Use built-in sprite regions and optional whole controls.")
-    parser.add_argument("--bee-tint", choices=("off", "safe", "extended"), default="off",
-                        help="Generate a separate Productive Bees world datapack. Never installed automatically.")
+    parser.add_argument("--bee-tint", choices=("off", "safe", "extended"), default=None,
+                        help="Generate a separate bee pack (max default extended). Never auto-installed.")
     parser.add_argument("--skip-runtime", action="store_true",
                         help="Skip runtime remaps including sprite atlases and paired armor in max mode.")
-    parser.add_argument("--flat-connected", action="store_true",
-                        help="Use single donor faces on eligible Chipped and Chisel cubes.")
+    parser.add_argument("--flat-connected", action=argparse.BooleanOptionalAction, default=None,
+                        help="Use flat fallback faces for eligible cubes (on in max).")
     parser.add_argument("--flat-fusion", action="store_true",
                         help="With max, also replace matched Rechiseled connected faces. Disables their joins.")
     parser.add_argument("--refresh", action="store_true",
@@ -972,7 +972,14 @@ def main():
                         help="Optional local Full ATM10 pack to supply missing donor sprites in Lite max.")
     parser.add_argument("--offline", action="store_true")
     parser.add_argument("--install", action="store_true", help="Activate the selected profile in the closed dev game.")
-    args = parser.parse_args()
+    args = parser.parse_args(arguments)
+    maximum = args.remaps == "max"
+    if args.flat_connected is None:
+        args.flat_connected = maximum
+    if args.geometry is None:
+        args.geometry = "all" if maximum and not args.skip_runtime else "off"
+    if args.bee_tint is None:
+        args.bee_tint = "extended" if maximum and not args.skip_runtime else "off"
     if args.atlas_sharing is None:
         args.atlas_sharing = "model" if args.remaps == "max" else "off"
     if args.bee_tint != "off" and (args.remaps != "max" or args.skip_runtime):
@@ -991,6 +998,11 @@ def main():
         parser.error("--compact applies to Full max only, optionally as part of both.")
     if args.full_atm and (not args.full_atm.is_file() or args.profile == "full" or args.remaps != "max"):
         parser.error("--full-atm requires a local ZIP file and Lite or both, with --remaps max.")
+    return args
+
+
+def main():
+    args = parse_arguments()
     instance = resolve_instance(args.instance)
     cache, output = args.cache.resolve(), args.output.resolve()
     bundle = args.import_bundle

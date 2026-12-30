@@ -229,6 +229,20 @@ def share(mode, aliases, records, originals, pack_models, overrides, highest, ar
                   and (sprite in repeated or sprite.split(":", 1)[0] in DECOR)}
     parsed = {name: json.loads(data) for name, data in overrides.items() if ModelAudit.relevant(name)}
     graph = originals | pack_models | parsed
+    # Athena scans the blockstate stack from below unless a dedicated definition exists.
+    # Model that lookup separately. Only materialize the definition if sharing redirects a slot.
+    # An explicit empty definition is intentional and suppresses the lookup.
+    for name in list(graph):
+        if "/blockstates/" not in name:
+            continue
+        definition = name.replace("/blockstates/", "/athena/")
+        if definition in graph or definition in highest:
+            continue
+        for layer in (originals, pack_models, parsed):
+            candidate = layer.get(name, {})
+            if str(candidate.get("athena:loader", "")).startswith("athena:"):
+                graph[definition] = candidate
+                break
     uses, opaque = inspect_graph(graph, candidates, highest)
     former, _ = inspect_graph(originals, candidates)
     runtime = {General.sprite_name(row["target"]) for row in RuntimeTextures.read_table("RuntimeTargets")

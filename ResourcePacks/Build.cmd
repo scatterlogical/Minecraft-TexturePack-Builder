@@ -44,8 +44,8 @@ echo wide     = Standard plus broader substitutions and ordinary Rechiseled mode
 echo all      = Wide plus experimental Silent Gear sets
 echo max      = All plus legacy donors, models, runtime remaps and shared atlas sprites
 echo exact    = Matching fingerprints only
-set "remaps=standard"
-set /p "remaps=Remap mode [standard]: "
+set "remaps=max"
+set /p "remaps=Remap mode [max]: "
 set "flat="
 set "geometry="
 set "extra="
@@ -75,7 +75,13 @@ goto SelectRemaps
 echo.
 echo Flat faces disable connected edges on matched cubes. Max keeps supported native sets.
 set "answer=N"
-set /p "answer=Use flat faces for these cubes? [y/N]: "
+set "choices=y/N"
+if /i "%remaps%"=="max" (
+    set "answer=Y"
+    set "choices=Y/n"
+)
+set /p "answer=Use flat faces for these cubes? [%choices%]: "
+set "flat=--no-flat-connected"
 if /i "%answer%"=="Y" set "flat=--flat-connected"
 if /i not "%remaps%"=="max" goto SelectInstall
 echo.
@@ -86,8 +92,9 @@ if /i "%answer%"=="Y" set "flat=%flat% --flat-fusion"
 echo.
 echo Geometry adds fitted armour, spell binders and Gate Zero models.
 echo All also changes Oritech surfaces and Cataclysm shields.
-set "answer=off"
-set /p "answer=Geometry - off, matched or all [off]: "
+set "answer=all"
+set /p "answer=Geometry - off, matched or all [all]: "
+if /i "%answer%"=="off" set "geometry=--geometry off"
 if /i "%answer%"=="matched" set "geometry=--geometry matched"
 if /i "%answer%"=="all" set "geometry=--geometry all"
 echo.
@@ -98,8 +105,9 @@ if /i "%answer%"=="regions" set "extra=--gui-atlas regions"
 if /i "%answer%"=="off" set "extra=--gui-atlas off"
 echo.
 echo Optional Productive Bees world datapack. Build only, never installed automatically.
-set "answer=off"
-set /p "answer=Bee tint - off, safe or extended [off]: "
+set "answer=extended"
+set /p "answer=Bee tint - off, safe or extended [extended]: "
+if /i "%answer%"=="off" set "extra=%extra% --bee-tint off"
 if /i "%answer%"=="safe" set "extra=%extra% --bee-tint safe"
 if /i "%answer%"=="extended" set "extra=%extra% --bee-tint extended"
 :SelectInstall
