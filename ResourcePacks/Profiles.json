@@ -1,0 +1,26 @@
+{
+  "full": {
+    "resolution": 128,
+    "base": [
+      "PureBDcraft 128x MC121.zip",
+      "[128x] All The Mods 10-3.0 - PureBDCraft - 1.21.1.zip"
+    ],
+    "overrides": [
+      "[128x] Biomes O Plenty BDCraft - 1.20-1.21.zip",
+      "[128x] Quark BDCraft - 1.20.zip"
+    ],
+    "gui": "Create-6.0.10-BDcraft-GUI-Compat-128x.zip"
+  },
+  "lite": {
+    "resolution": 64,
+    "base": [
+      "PureBDcraft 64x MC121.zip",
+      "[64x] All The Mods 10.244 - PureBDCraft - 1.21.1.zip"
+    ],
+    "overrides": [
+      "[64x] Biomes O Plenty BDCraft - 1.20-1.21.zip",
+      "[64x] Quark BDCraft - 1.20.zip"
+    ],
+    "gui": "Create-6.0.10-BDcraft-GUI-Compat-64x.zip"
+  }
+}

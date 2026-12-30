@@ -1,0 +1,7 @@
+/Cache/
+/Generated/
+/Donors/
+/*.zip
+/__pycache__/
+/Remaps/__pycache__/
+*.partial

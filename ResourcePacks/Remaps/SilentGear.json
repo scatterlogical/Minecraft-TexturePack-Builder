@@ -1,0 +1,2162 @@
+{
+  "archive": "boat-64.zip",
+  "url": "https://edge.forgecdn.net/files/4964/528/PureBDcraft%2064x%20MC17.zip",
+  "sha256": "1a9afe4a977a6b3915fb36614bb9db7c1f50fa8f04ded51845ee71865f21a390",
+  "sources": {
+    "scatternauts_sg_donor:item/pickaxe/_pickaxe_head": {
+      "member": "assets/tinker/textures/items/pickaxe/_pickaxe_head.png",
+      "sha256": "b4fb3aecc8ff3623c0fde5c24f06816acd079df383eaab869f5ec4ab0e0c1f1d",
+      "size": 1472
+    },
+    "scatternauts_sg_donor:item/pickaxe/_pickaxe_handle": {
+      "member": "assets/tinker/textures/items/pickaxe/_pickaxe_handle.png",
+      "sha256": "254c386d1a6d66527948b2f972acebcdfd0bf1898f8ca3878d6646b5e7b4fba8",
+      "size": 1398
+    },
+    "scatternauts_sg_donor:item/pickaxe/_pickaxe_head_broken": {
+      "member": "assets/tinker/textures/items/pickaxe/_pickaxe_head_broken.png",
+      "sha256": "281050a08aa8d851b46d2c5e1e2bcff02b538adcad9dee9289f74232d560ec9f",
+      "size": 1566
+    },
+    "scatternauts_sg_donor:item/pickaxe/_pickaxe_accessory": {
+      "member": "assets/tinker/textures/items/pickaxe/_pickaxe_accessory.png",
+      "sha256": "0d17bd7349111cae0cf02323a676784b2b738e556e41967f296453bfb5f051ea",
+      "size": 665
+    },
+    "scatternauts_sg_donor:item/axe/_axe_head": {
+      "member": "assets/tinker/textures/items/axe/_axe_head.png",
+      "sha256": "f1e09ea8a92368161f021779109c276c53e7f4663fe321aea47e8334a424104c",
+      "size": 1662
+    },
+    "scatternauts_sg_donor:item/axe/_axe_handle": {
+      "member": "assets/tinker/textures/items/axe/_axe_handle.png",
+      "sha256": "9aacae3ec65f9d286e0b385718efe36b8b38c41dcfa5851166a56d2b2cf1e72a",
+      "size": 1318
+    },
+    "scatternauts_sg_donor:item/axe/_axe_head_broken": {
+      "member": "assets/tinker/textures/items/axe/_axe_head_broken.png",
+      "sha256": "2d51e25c9a55e6c36c3660007f8fdd2054740c4e4756ec29e21f742285b319d4",
+      "size": 1631
+    },
+    "scatternauts_sg_donor:item/shovel/_shovel_head": {
+      "member": "assets/tinker/textures/items/shovel/_shovel_head.png",
+      "sha256": "6394e94de472559d722a096cbf838eae825f9045534e43fc737ba1fd494b57dc",
+      "size": 1157
+    },
+    "scatternauts_sg_donor:item/shovel/_shovel_handle": {
+      "member": "assets/tinker/textures/items/shovel/_shovel_handle.png",
+      "sha256": "8bc2899590a12527980c603ad0c5500d180303436a9d141d81f75f732976567a",
+      "size": 1689
+    },
+    "scatternauts_sg_donor:item/shovel/_shovel_head_broken": {
+      "member": "assets/tinker/textures/items/shovel/_shovel_head_broken.png",
+      "sha256": "40a56a22a1fcfecf7bdea54a2df5710297698857686f131ac0a10e1c53b6d3d6",
+      "size": 1202
+    },
+    "scatternauts_sg_donor:item/hammer/_hammer_head": {
+      "member": "assets/tinker/textures/items/hammer/_hammer_head.png",
+      "sha256": "99b4c1ea42929389b855c9c1466e994edb3c1344649dd45e34af6b6910346b72",
+      "size": 1738
+    },
+    "scatternauts_sg_donor:item/hammer/_hammer_handle": {
+      "member": "assets/tinker/textures/items/hammer/_hammer_handle.png",
+      "sha256": "5d06c34d5dd275c508a8162069903f30b5d8cd14f8ae9be117adb47e8a239efc",
+      "size": 1284
+    },
+    "scatternauts_sg_donor:item/hammer/_hammer_front": {
+      "member": "assets/tinker/textures/items/hammer/_hammer_front.png",
+      "sha256": "e9a0c11e02040cdb491ff75f26e9338da0df401f1b14a17856392db1e60c3109",
+      "size": 674
+    },
+    "scatternauts_sg_donor:item/hammer/_hammer_back": {
+      "member": "assets/tinker/textures/items/hammer/_hammer_back.png",
+      "sha256": "d1227a29930120fbc8df42cc10e05aa42f1d559d2f82da2dfabe3936369ef723",
+      "size": 600
+    },
+    "scatternauts_sg_donor:item/mattock/_mattock_head": {
+      "member": "assets/tinker/textures/items/mattock/_mattock_head.png",
+      "sha256": "390bfbc12e2f3ec8300bc4abb2270e93bf6709d3947b3e42338ea424b5ea1fb0",
+      "size": 1152
+    },
+    "scatternauts_sg_donor:item/mattock/_mattock_handle": {
+      "member": "assets/tinker/textures/items/mattock/_mattock_handle.png",
+      "sha256": "d6900a240af434f51066be9ba371274d435f9b91e882421eb5d18536590a36de",
+      "size": 1594
+    },
+    "scatternauts_sg_donor:item/mattock/_mattock_head_broken": {
+      "member": "assets/tinker/textures/items/mattock/_mattock_head_broken.png",
+      "sha256": "90082ce5421cba54b25669ada76bf7d67a5f0151f76883fa2025a317fe9a6995",
+      "size": 1107
+    },
+    "scatternauts_sg_donor:item/mattock/_mattock_back": {
+      "member": "assets/tinker/textures/items/mattock/_mattock_back.png",
+      "sha256": "6238ae8f09ad6be9f162bc0c1d1cde0fb9f7395f8082386a9c9b575203e19046",
+      "size": 772
+    },
+    "scatternauts_sg_donor:item/cutlass/_cutlass_blade": {
+      "member": "assets/tinker/textures/items/cutlass/_cutlass_blade.png",
+      "sha256": "910518d5816b8eb155a94882c2ee4dbd80bd12011e050897aa9021e35c355bd4",
+      "size": 1784
+    },
+    "scatternauts_sg_donor:item/cutlass/_cutlass_handle": {
+      "member": "assets/tinker/textures/items/cutlass/_cutlass_handle.png",
+      "sha256": "a93aabf3d5458ad876efdabad043fbbc7e1457aa999e04fafa54c27e91dc9274",
+      "size": 792
+    },
+    "scatternauts_sg_donor:item/cutlass/_cutlass_blade_broken": {
+      "member": "assets/tinker/textures/items/cutlass/_cutlass_blade_broken.png",
+      "sha256": "071b90123c9776c408f9317e9fe2d1f23f319d393993e2bbab93b2b45530acdc",
+      "size": 1739
+    },
+    "scatternauts_sg_donor:item/cutlass/_cutlass_guard": {
+      "member": "assets/tinker/textures/items/cutlass/_cutlass_guard.png",
+      "sha256": "ebd29b1f2f3c6d212b0b79dde97c1a7d7e5ba77e82f130f6d315aa2104a96205",
+      "size": 964
+    },
+    "scatternauts_sg_donor:item/throwingknife/_knife_blade": {
+      "member": "assets/tinker/textures/items/throwingknife/_knife_blade.png",
+      "sha256": "110fef0bf9adf4fbfcc068629a121847ad7688d29c34d736f7608a5a6726c411",
+      "size": 1515
+    },
+    "scatternauts_sg_donor:item/throwingknife/_knife_handle": {
+      "member": "assets/tinker/textures/items/throwingknife/_knife_handle.png",
+      "sha256": "65d4db226d88fdb906a7d62ab2b7c958d26ee157b6276b452491b126b67f1dc9",
+      "size": 1451
+    },
+    "scatternauts_sg_donor:item/arrow/_arrow_head": {
+      "member": "assets/tinker/textures/items/arrow/_arrow_head.png",
+      "sha256": "643e1c19ed0308071690bf81ca4c5f5d3078c0355811693e0518e66e6690d249",
+      "size": 895
+    },
+    "scatternauts_sg_donor:item/arrow/_arrow_shaft": {
+      "member": "assets/tinker/textures/items/arrow/_arrow_shaft.png",
+      "sha256": "b1be9221d9c0bf82495c8e51a79aa2b910e329d7fc3e94f41c81c9283c4a0130",
+      "size": 545
+    },
+    "scatternauts_sg_donor:item/arrow/_arrow_fletching": {
+      "member": "assets/tinker/textures/items/arrow/_arrow_fletching.png",
+      "sha256": "ee94923e6ebcd30c7eb3a8e4feb86f1efdfce02570b9a79826ca67902b069f90",
+      "size": 1253
+    },
+    "scatternauts_sg_donor:item/dagger/_dagger_blade": {
+      "member": "assets/tinker/textures/items/dagger/_dagger_blade.png",
+      "sha256": "a57dd7d7c942841337bc8d2bce440a795d48e4c68300ad1b8a28ea583a84f33d",
+      "size": 1292
+    },
+    "scatternauts_sg_donor:item/dagger/_dagger_handle": {
+      "member": "assets/tinker/textures/items/dagger/_dagger_handle.png",
+      "sha256": "a3758697ed7857024b728a52a4f111cd485f32aefc21c5d4ec4aeaf60f65a2f4",
+      "size": 752
+    },
+    "scatternauts_sg_donor:item/dagger/_dagger_blade_broken": {
+      "member": "assets/tinker/textures/items/dagger/_dagger_blade_broken.png",
+      "sha256": "10efd4aa2278957f7d41b23b6f2dd8abb6bdbc684aba18c68d87715da50a2c22",
+      "size": 1371
+    },
+    "scatternauts_sg_donor:item/dagger/_dagger_accessory": {
+      "member": "assets/tinker/textures/items/dagger/_dagger_accessory.png",
+      "sha256": "4b7173d0349b556f9eec3e39f4a6a003b0aa7f43281a5b8ccee4a9dc8a645c4a",
+      "size": 575
+    },
+    "scatternauts_sg_donor:item/excavator/_excavator_head": {
+      "member": "assets/tinker/textures/items/excavator/_excavator_head.png",
+      "sha256": "1c90d6716a806c6b620bbf5a20bafcafdbab5bab5c92ec37d9599d4c75d35ad7",
+      "size": 1629
+    },
+    "scatternauts_sg_donor:item/excavator/_excavator_handle": {
+      "member": "assets/tinker/textures/items/excavator/_excavator_handle.png",
+      "sha256": "dff88f257eeeacdb99744614f83017822dba555b3f993c331886a35f5f14ac6d",
+      "size": 629
+    },
+    "scatternauts_sg_donor:item/excavator/_excavator_head_broken": {
+      "member": "assets/tinker/textures/items/excavator/_excavator_head_broken.png",
+      "sha256": "71bd69c8ea7081b197536822f3ac53db021ec14bc361a2a4e620f659854ad45a",
+      "size": 1612
+    },
+    "scatternauts_sg_donor:item/excavator/_excavator_binding": {
+      "member": "assets/tinker/textures/items/excavator/_excavator_binding.png",
+      "sha256": "915b31b855b7894bf2af92747e8f4918c48e1cbc1b16483a4de4727b13fe5f84",
+      "size": 704
+    },
+    "scatternauts_sg_donor:item/excavator/_excavator_grip": {
+      "member": "assets/tinker/textures/items/excavator/_excavator_grip.png",
+      "sha256": "100d7a0df5b7f0ff0f0097d5e35a404f3ef64d6e8d1dfa91c0a8d8c955df7893",
+      "size": 732
+    },
+    "scatternauts_sg_donor:item/javelin/_javelin_head": {
+      "member": "assets/tinker/textures/items/javelin/_javelin_head.png",
+      "sha256": "445554ba6d3dfc09e75b0ec8bafa9f357bddff36ffe99e72a97d8a237d081db6",
+      "size": 1054
+    },
+    "scatternauts_sg_donor:item/javelin/_javelin_handle": {
+      "member": "assets/tinker/textures/items/javelin/_javelin_handle.png",
+      "sha256": "0c22e79fec6f1edca33cd85be0e57f4b794006d6dc48a6db0ea1f344a03a3077",
+      "size": 640
+    },
+    "scatternauts_sg_donor:item/javelin/_javelin_head_broken": {
+      "member": "assets/tinker/textures/items/javelin/_javelin_head_broken.png",
+      "sha256": "4dc6dfda4923797fa8be1e474783937e4700f1084c7938b942fad30c5103f7d2",
+      "size": 890
+    },
+    "scatternauts_sg_donor:item/javelin/_javelin_accessory": {
+      "member": "assets/tinker/textures/items/javelin/_javelin_accessory.png",
+      "sha256": "3010ca0dc9c1f4e336c65e034cc17a1af49db467eade3d14893bb3c6fc04dfab",
+      "size": 630
+    },
+    "scatternauts_sg_donor:item/scythe/_scythe_head": {
+      "member": "assets/tinker/textures/items/scythe/_scythe_head.png",
+      "sha256": "561fc83052083d97eae35048f88d5b40fbfd324a2a2f75b6a6963065760c33f8",
+      "size": 1595
+    },
+    "scatternauts_sg_donor:item/scythe/_scythe_handle": {
+      "member": "assets/tinker/textures/items/scythe/_scythe_handle.png",
+      "sha256": "83e90fa5202e7ea0ed338aceeafa44cabd2d88cb2a7920001eaea8b84ea915a7",
+      "size": 1047
+    },
+    "scatternauts_sg_donor:item/scythe/_scythe_head_broken": {
+      "member": "assets/tinker/textures/items/scythe/_scythe_head_broken.png",
+      "sha256": "8d1af43b65d245a94b53edd27cf2265dfb055046c14bec09d9a2bc3b3513a072",
+      "size": 1631
+    },
+    "scatternauts_sg_donor:item/scythe/_scythe_binding": {
+      "member": "assets/tinker/textures/items/scythe/_scythe_binding.png",
+      "sha256": "c91e776b71ce63e62b6f39e9434c4aa7146c9b63f86b03e7ca3fd09cf8b2c898",
+      "size": 903
+    },
+    "scatternauts_sg_donor:item/scythe/_scythe_accessory": {
+      "member": "assets/tinker/textures/items/scythe/_scythe_accessory.png",
+      "sha256": "0528a750040ef0b5cee449740a03e92015a7b156688352737e81f28fb9c47d40",
+      "size": 610
+    },
+    "scatternauts_sg_donor:item/shortbow/_bow_top": {
+      "member": "assets/tinker/textures/items/shortbow/_bow_top.png",
+      "sha256": "850d565d6eda2b28e07506c60d1bd738352f0d9893fbf68f0325112092cc73da",
+      "size": 1100
+    },
+    "scatternauts_sg_donor:item/shortbow/_bow_bottom": {
+      "member": "assets/tinker/textures/items/shortbow/_bow_bottom.png",
+      "sha256": "16b498eafc74c13635521cf860d8cb93a379ef3a7a8225cd54fc8a47916f3e72",
+      "size": 1172
+    },
+    "scatternauts_sg_donor:item/shortbow/_bowstring": {
+      "member": "assets/tinker/textures/items/shortbow/_bowstring.png",
+      "sha256": "bdf1e855995317dfd84a45abea3072ded3d8fe3d8540d9c054f2a741b073d860",
+      "size": 220
+    },
+    "scatternauts_sg_donor:item/shortbow/_bow_top_1": {
+      "member": "assets/tinker/textures/items/shortbow/_bow_top_1.png",
+      "sha256": "850d565d6eda2b28e07506c60d1bd738352f0d9893fbf68f0325112092cc73da",
+      "size": 1100
+    },
+    "scatternauts_sg_donor:item/shortbow/_bow_bottom_1": {
+      "member": "assets/tinker/textures/items/shortbow/_bow_bottom_1.png",
+      "sha256": "16b498eafc74c13635521cf860d8cb93a379ef3a7a8225cd54fc8a47916f3e72",
+      "size": 1172
+    },
+    "scatternauts_sg_donor:item/shortbow/_bowstring_1": {
+      "member": "assets/tinker/textures/items/shortbow/_bowstring_1.png",
+      "sha256": "317d211265c66a486d2bfe28a901e69651e777d691b55ccb4c8abe0caf20ac5f",
+      "size": 483
+    },
+    "scatternauts_sg_donor:item/shortbow/_bow_top_2": {
+      "member": "assets/tinker/textures/items/shortbow/_bow_top_2.png",
+      "sha256": "850d565d6eda2b28e07506c60d1bd738352f0d9893fbf68f0325112092cc73da",
+      "size": 1100
+    },
+    "scatternauts_sg_donor:item/shortbow/_bow_bottom_2": {
+      "member": "assets/tinker/textures/items/shortbow/_bow_bottom_2.png",
+      "sha256": "6ee0e4d33e32b4571ceb721948a0428c7213b08642a3409cb106df76990cf647",
+      "size": 1172
+    },
+    "scatternauts_sg_donor:item/shortbow/_bowstring_2": {
+      "member": "assets/tinker/textures/items/shortbow/_bowstring_2.png",
+      "sha256": "85f61ed05a40545435ad05ab3c21fedca3ffb2a3a69bd4715c3a940342767998",
+      "size": 395
+    },
+    "scatternauts_sg_donor:item/shortbow/_bow_top_3": {
+      "member": "assets/tinker/textures/items/shortbow/_bow_top_3.png",
+      "sha256": "850d565d6eda2b28e07506c60d1bd738352f0d9893fbf68f0325112092cc73da",
+      "size": 1100
+    },
+    "scatternauts_sg_donor:item/shortbow/_bow_bottom_3": {
+      "member": "assets/tinker/textures/items/shortbow/_bow_bottom_3.png",
+      "sha256": "6ee0e4d33e32b4571ceb721948a0428c7213b08642a3409cb106df76990cf647",
+      "size": 1172
+    },
+    "scatternauts_sg_donor:item/shortbow/_bowstring_3": {
+      "member": "assets/tinker/textures/items/shortbow/_bowstring_3.png",
+      "sha256": "67491de2b820ee53fdb49c55a8691b6dfde4f9850845ce78c62b0aa9e05a5425",
+      "size": 434
+    },
+    "scatternauts_sg_donor:item/shortbow/_bowstring_broken": {
+      "member": "assets/tinker/textures/items/shortbow/_bowstring_broken.png",
+      "sha256": "2fde54ff85d4d7514d7f4ab3ffa84f295b84a88ce7a841a1e2210e259d162563",
+      "size": 786
+    },
+    "scatternauts_sg_donor:item/crossbow/_crossbow_bow": {
+      "member": "assets/tinker/textures/items/crossbow/_crossbow_bow.png",
+      "sha256": "07464918ad0233363fac59999196215aef9d481fac69c8d295e1e9213ad8ab54",
+      "size": 1898
+    },
+    "scatternauts_sg_donor:item/crossbow/_crossbow_body": {
+      "member": "assets/tinker/textures/items/crossbow/_crossbow_body.png",
+      "sha256": "7d0b2523a4dd579c597eb6b4b5ea13b7298a805a56e17b0c7d9fb3992150505c",
+      "size": 2686
+    },
+    "scatternauts_sg_donor:item/crossbow/_crossbow_string": {
+      "member": "assets/tinker/textures/items/crossbow/_crossbow_string.png",
+      "sha256": "fa8a46220a3e31d943ae2b09e93d89bf327e0e38f9c45d29cedda741d653c1fa",
+      "size": 379
+    },
+    "scatternauts_sg_donor:item/crossbow/_crossbow_binding": {
+      "member": "assets/tinker/textures/items/crossbow/_crossbow_binding.png",
+      "sha256": "c1e2fbe873a2ce10a65d8f8a0fc61dad9390703e77f6d1b5b3bb4e52d5db15fe",
+      "size": 974
+    },
+    "scatternauts_sg_donor:item/crossbow/_crossbow_bow_1": {
+      "member": "assets/tinker/textures/items/crossbow/_crossbow_bow_1.png",
+      "sha256": "715d8e116f2b0dd7edeafc0041b22e448df294ba68b11f32353d7d965514d324",
+      "size": 1679
+    },
+    "scatternauts_sg_donor:item/crossbow/_crossbow_string_1": {
+      "member": "assets/tinker/textures/items/crossbow/_crossbow_string_1.png",
+      "sha256": "0a629a177c71c94f97249ef86da6789eb0adc33e85d3b25e9843e66ae98b1a7d",
+      "size": 1027
+    },
+    "scatternauts_sg_donor:item/crossbow/_crossbow_bow_2": {
+      "member": "assets/tinker/textures/items/crossbow/_crossbow_bow_2.png",
+      "sha256": "dfe40819fd36c7e2d8b6c5d85846681bb3826ae43e6ce81f09521d91a11042cc",
+      "size": 1854
+    },
+    "scatternauts_sg_donor:item/crossbow/_crossbow_string_2": {
+      "member": "assets/tinker/textures/items/crossbow/_crossbow_string_2.png",
+      "sha256": "e509c9bf2bcb06a855b708dc07b1c8449b94e681845240b7a84ea0f7954ee9ea",
+      "size": 1212
+    },
+    "scatternauts_sg_donor:item/crossbow/_crossbow_bow_3": {
+      "member": "assets/tinker/textures/items/crossbow/_crossbow_bow_3.png",
+      "sha256": "e71834eb915802ebdac6f2e63e71fae62487f8d782e824bbb19263472de0a734",
+      "size": 1809
+    },
+    "scatternauts_sg_donor:item/crossbow/_crossbow_string_3": {
+      "member": "assets/tinker/textures/items/crossbow/_crossbow_string_3.png",
+      "sha256": "e6a5af79f14e6e48c8903221cc3a418d0ba5628a527bd4e63cfa8fdcd4d023b1",
+      "size": 907
+    },
+    "scatternauts_sg_donor:item/pickmattock/_pickmattock_accessory": {
+      "member": "assets/tinker/textures/items/pickmattock/_pickmattock_accessory.png",
+      "sha256": "601b5f4b9aef03fba4876a65e242d1e4a4358f2df2c97024e74d3a6ef9f5a9b4",
+      "size": 665
+    },
+    "scatternauts_sg_donor:item/pickmattock/_pickmattock_head_broken": {
+      "member": "assets/tinker/textures/items/pickmattock/_pickmattock_head_broken.png",
+      "sha256": "f076ecc21bf5c54517d402e2018e3bbf6d07c4243ca9313b7feaed97ec0a1d83",
+      "size": 726
+    },
+    "scatternauts_sg_donor:item/pickmattock/_pickmattock_back": {
+      "member": "assets/tinker/textures/items/pickmattock/_pickmattock_back.png",
+      "sha256": "f72d899815d5b258168396cc0d9d89ed89920e7d11f7e791d3fe045f9dcc66b5",
+      "size": 600
+    },
+    "scatternauts_sg_donor:item/pickmattock/_pickmattock_head": {
+      "member": "assets/tinker/textures/items/pickmattock/_pickmattock_head.png",
+      "sha256": "72ed8e833f3e86693a137b03ba3feca1009716b315095b22b770d00acc7546b6",
+      "size": 710
+    },
+    "scatternauts_sg_donor:item/pickmattock/_pickmattock_handle": {
+      "member": "assets/tinker/textures/items/pickmattock/_pickmattock_handle.png",
+      "sha256": "fc41a2b732048adf004e2e8a6981b5397a78f418d02a9d9cf2e6c47433f0bec8",
+      "size": 1398
+    },
+    "scatternauts_sg_donor:item/longsword/_longsword_accessory": {
+      "member": "assets/tinker/textures/items/longsword/_longsword_accessory.png",
+      "sha256": "f8c9ff24afcfbfd3119a265e53f3fecafec84669ceae125aa38943a3a8c61af0",
+      "size": 1336
+    },
+    "scatternauts_sg_donor:item/longsword/_longsword_blade_broken": {
+      "member": "assets/tinker/textures/items/longsword/_longsword_blade_broken.png",
+      "sha256": "1e533940b1099943a07146938a3d804ece116ab9a34b5927044bdd6d46087d63",
+      "size": 1561
+    },
+    "scatternauts_sg_donor:item/longsword/_longsword_blade": {
+      "member": "assets/tinker/textures/items/longsword/_longsword_blade.png",
+      "sha256": "c5dc5a25be3a5fbf969ecc84098c0e92824bd3684c8c0a019590a72b1ef4620a",
+      "size": 1286
+    },
+    "scatternauts_sg_donor:item/longsword/_longsword_handle": {
+      "member": "assets/tinker/textures/items/longsword/_longsword_handle.png",
+      "sha256": "5fa741ca3afdcd82d8405faddd1d018e4f56598cecf53dada41853fe0e26b7ad",
+      "size": 807
+    },
+    "scatternauts_sg_donor:item/cleaver/_cleaver_guard": {
+      "member": "assets/tinker/textures/items/cleaver/_cleaver_guard.png",
+      "sha256": "04a40bb6b00349574f397128eeefa65700ffbc1ef9778e9588301a4ee00fcbc0",
+      "size": 1573
+    },
+    "scatternauts_sg_donor:item/cleaver/_cleaver_head_broken": {
+      "member": "assets/tinker/textures/items/cleaver/_cleaver_head_broken.png",
+      "sha256": "c28724285c66ccf6db585536394dc3c23fb1cfaa8f7794005eb7ee6594d8bc6d",
+      "size": 1258
+    },
+    "scatternauts_sg_donor:item/cleaver/_cleaver_shield": {
+      "member": "assets/tinker/textures/items/cleaver/_cleaver_shield.png",
+      "sha256": "7e9c8ef4204e0b2c7d43bc47db4fefa795735b9b4d77e54098d6916c96115c7b",
+      "size": 801
+    },
+    "scatternauts_sg_donor:item/cleaver/_cleaver_head": {
+      "member": "assets/tinker/textures/items/cleaver/_cleaver_head.png",
+      "sha256": "86ea5d4610a942edef910dc08a2baa12d46cf49592d1d41d334e19c5cfb818d3",
+      "size": 1164
+    },
+    "scatternauts_sg_donor:item/cleaver/_cleaver_handle": {
+      "member": "assets/tinker/textures/items/cleaver/_cleaver_handle.png",
+      "sha256": "f4ab0fc3303de01f5a3bf34eca0035bcc9401698ddf387546851dd2b5c008609",
+      "size": 429
+    }
+  },
+  "tiers": {
+    "Core": [
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/pickaxe/_highlight"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "scatternauts_sg_donor:item/pickaxe/_pickaxe_accessory",
+        "sprite": "silentgear:item/pickaxe/binding_generic"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/pickaxe/broken/_highlight"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "scatternauts_sg_donor:item/pickaxe/_pickaxe_head_broken",
+        "sprite": "silentgear:item/pickaxe/broken/main_generic_hc"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "scatternauts_sg_donor:item/pickaxe/_pickaxe_head_broken",
+        "sprite": "silentgear:item/pickaxe/broken/main_generic_lc"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/pickaxe/broken/main_splotches"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/pickaxe/broken/tip_sharp"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/pickaxe/broken/tip_smooth"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/pickaxe/grip_wool"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "scatternauts_sg_donor:item/pickaxe/_pickaxe_head",
+        "sprite": "silentgear:item/pickaxe/main"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "scatternauts_sg_donor:item/pickaxe/_pickaxe_head",
+        "sprite": "silentgear:item/pickaxe/main_generic_hc"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "scatternauts_sg_donor:item/pickaxe/_pickaxe_head",
+        "sprite": "silentgear:item/pickaxe/main_generic_lc"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/pickaxe/main_splotches"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "scatternauts_sg_donor:item/pickaxe/_pickaxe_handle",
+        "sprite": "silentgear:item/pickaxe/rod"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "scatternauts_sg_donor:item/pickaxe/_pickaxe_handle",
+        "sprite": "silentgear:item/pickaxe/rod_generic_hc"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "scatternauts_sg_donor:item/pickaxe/_pickaxe_handle",
+        "sprite": "silentgear:item/pickaxe/rod_generic_lc"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/pickaxe/spoon"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/pickaxe/tip_sharp"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/pickaxe/tip_smooth"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/axe/_highlight"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/axe/binding_generic"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/axe/broken/_highlight"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "scatternauts_sg_donor:item/axe/_axe_head_broken",
+        "sprite": "silentgear:item/axe/broken/main_generic_hc"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "scatternauts_sg_donor:item/axe/_axe_head_broken",
+        "sprite": "silentgear:item/axe/broken/main_generic_lc"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/axe/broken/main_splotches"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/axe/broken/tip_sharp"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/axe/broken/tip_smooth"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/axe/grip_wool"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "scatternauts_sg_donor:item/axe/_axe_head",
+        "sprite": "silentgear:item/axe/main_generic_hc"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "scatternauts_sg_donor:item/axe/_axe_head",
+        "sprite": "silentgear:item/axe/main_generic_lc"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/axe/main_splotches"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "scatternauts_sg_donor:item/axe/_axe_handle",
+        "sprite": "silentgear:item/axe/rod_generic_hc"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "scatternauts_sg_donor:item/axe/_axe_handle",
+        "sprite": "silentgear:item/axe/rod_generic_lc"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/axe/tip_sharp"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/axe/tip_smooth"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/shovel/_highlight"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/shovel/binding_generic"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/shovel/broken/_highlight"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "scatternauts_sg_donor:item/shovel/_shovel_head_broken",
+        "sprite": "silentgear:item/shovel/broken/main_generic_hc"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "scatternauts_sg_donor:item/shovel/_shovel_head_broken",
+        "sprite": "silentgear:item/shovel/broken/main_generic_lc"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/shovel/broken/main_splotches"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/shovel/broken/tip_sharp"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/shovel/broken/tip_smooth"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/shovel/grip_wool"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "scatternauts_sg_donor:item/shovel/_shovel_head",
+        "sprite": "silentgear:item/shovel/main_generic_hc"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "scatternauts_sg_donor:item/shovel/_shovel_head",
+        "sprite": "silentgear:item/shovel/main_generic_lc"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/shovel/main_splotches"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "scatternauts_sg_donor:item/shovel/_shovel_handle",
+        "sprite": "silentgear:item/shovel/rod_generic_hc"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "scatternauts_sg_donor:item/shovel/_shovel_handle",
+        "sprite": "silentgear:item/shovel/rod_generic_lc"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/shovel/tip_sharp"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/shovel/tip_smooth"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/hammer/_highlight"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "scatternauts_sg_donor:item/hammer/_hammer_front",
+        "sprite": "silentgear:item/hammer/binding_generic"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/hammer/broken/_highlight"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "scatternauts_sg_donor:item/hammer/_hammer_head",
+        "sprite": "silentgear:item/hammer/broken/main_generic_hc"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "scatternauts_sg_donor:item/hammer/_hammer_head",
+        "sprite": "silentgear:item/hammer/broken/main_generic_lc"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/hammer/broken/main_splotches"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/hammer/broken/tip_sharp"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/hammer/broken/tip_smooth"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "scatternauts_sg_donor:item/hammer/_hammer_back",
+        "sprite": "silentgear:item/hammer/grip_wool"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "scatternauts_sg_donor:item/hammer/_hammer_head",
+        "sprite": "silentgear:item/hammer/main_generic_hc"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "scatternauts_sg_donor:item/hammer/_hammer_head",
+        "sprite": "silentgear:item/hammer/main_generic_lc"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/hammer/main_splotches"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "scatternauts_sg_donor:item/hammer/_hammer_handle",
+        "sprite": "silentgear:item/hammer/rod_generic_hc"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "scatternauts_sg_donor:item/hammer/_hammer_handle",
+        "sprite": "silentgear:item/hammer/rod_generic_lc"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/hammer/spoon"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/hammer/tip_sharp"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/hammer/tip_smooth"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/hammer/wide_plate"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/mattock/_highlight"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "scatternauts_sg_donor:item/mattock/_mattock_back",
+        "sprite": "silentgear:item/mattock/binding_generic"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/mattock/broken/_highlight"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "scatternauts_sg_donor:item/mattock/_mattock_head_broken",
+        "sprite": "silentgear:item/mattock/broken/main_generic_hc"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "scatternauts_sg_donor:item/mattock/_mattock_head_broken",
+        "sprite": "silentgear:item/mattock/broken/main_generic_lc"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/mattock/broken/main_splotches"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/mattock/broken/tip_sharp"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/mattock/broken/tip_smooth"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/mattock/grip_wool"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "scatternauts_sg_donor:item/mattock/_mattock_head",
+        "sprite": "silentgear:item/mattock/main_generic_hc"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "scatternauts_sg_donor:item/mattock/_mattock_head",
+        "sprite": "silentgear:item/mattock/main_generic_lc"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/mattock/main_splotches"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "scatternauts_sg_donor:item/mattock/_mattock_handle",
+        "sprite": "silentgear:item/mattock/rod_generic_hc"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "scatternauts_sg_donor:item/mattock/_mattock_handle",
+        "sprite": "silentgear:item/mattock/rod_generic_lc"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/mattock/tip_sharp"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/mattock/tip_smooth"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/sword/_highlight"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "scatternauts_sg_donor:item/cutlass/_cutlass_guard",
+        "sprite": "silentgear:item/sword/binding_generic"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/sword/broken/_highlight"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "scatternauts_sg_donor:item/cutlass/_cutlass_blade_broken",
+        "sprite": "silentgear:item/sword/broken/main_generic_hc"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "scatternauts_sg_donor:item/cutlass/_cutlass_blade_broken",
+        "sprite": "silentgear:item/sword/broken/main_generic_lc"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/sword/broken/main_splotches"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/sword/broken/tip_sharp"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/sword/broken/tip_smooth"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/sword/grip_wool"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/sword/guard_generic_hc"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/sword/guard_generic_lc"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "scatternauts_sg_donor:item/cutlass/_cutlass_blade",
+        "sprite": "silentgear:item/sword/main_generic_hc"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "scatternauts_sg_donor:item/cutlass/_cutlass_blade",
+        "sprite": "silentgear:item/sword/main_generic_lc"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/sword/main_splotches"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "scatternauts_sg_donor:item/cutlass/_cutlass_handle",
+        "sprite": "silentgear:item/sword/rod_generic_hc"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "scatternauts_sg_donor:item/cutlass/_cutlass_handle",
+        "sprite": "silentgear:item/sword/rod_generic_lc"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/sword/tip_sharp"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/sword/tip_smooth"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/knife/_highlight"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/knife/binding_generic"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/knife/broken/_highlight"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "scatternauts_sg_donor:item/throwingknife/_knife_blade",
+        "sprite": "silentgear:item/knife/broken/main_generic_hc"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "scatternauts_sg_donor:item/throwingknife/_knife_blade",
+        "sprite": "silentgear:item/knife/broken/main_generic_lc"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/knife/broken/main_splotches"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/knife/broken/tip_sharp"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/knife/broken/tip_smooth"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/knife/grip_wool"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "scatternauts_sg_donor:item/throwingknife/_knife_blade",
+        "sprite": "silentgear:item/knife/main_generic_hc"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "scatternauts_sg_donor:item/throwingknife/_knife_blade",
+        "sprite": "silentgear:item/knife/main_generic_lc"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/knife/main_splotches"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "scatternauts_sg_donor:item/throwingknife/_knife_handle",
+        "sprite": "silentgear:item/knife/rod_generic_hc"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "scatternauts_sg_donor:item/throwingknife/_knife_handle",
+        "sprite": "silentgear:item/knife/rod_generic_lc"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/knife/tip_sharp"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/knife/tip_smooth"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/arrow/_highlight"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/arrow/binding_generic"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "scatternauts_sg_donor:item/arrow/_arrow_fletching",
+        "sprite": "silentgear:item/arrow/fletching_generic"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "scatternauts_sg_donor:item/arrow/_arrow_head",
+        "sprite": "silentgear:item/arrow/main_generic_hc"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "scatternauts_sg_donor:item/arrow/_arrow_head",
+        "sprite": "silentgear:item/arrow/main_generic_lc"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/arrow/main_splotches"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "scatternauts_sg_donor:item/arrow/_arrow_shaft",
+        "sprite": "silentgear:item/arrow/rod_generic_hc"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "scatternauts_sg_donor:item/arrow/_arrow_shaft",
+        "sprite": "silentgear:item/arrow/rod_generic_lc"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/arrow/tip_sharp"
+      }
+    ],
+    "Binding-Trial": [
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/dagger/_highlight"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "scatternauts_sg_donor:item/dagger/_dagger_accessory",
+        "sprite": "silentgear:item/dagger/binding_generic"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/dagger/broken/_highlight"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "scatternauts_sg_donor:item/dagger/_dagger_blade_broken",
+        "sprite": "silentgear:item/dagger/broken/main_generic_hc"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "scatternauts_sg_donor:item/dagger/_dagger_blade_broken",
+        "sprite": "silentgear:item/dagger/broken/main_generic_lc"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/dagger/broken/main_splotches"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/dagger/broken/tip_sharp"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/dagger/broken/tip_smooth"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/dagger/grip_wool"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "scatternauts_sg_donor:item/dagger/_dagger_blade",
+        "sprite": "silentgear:item/dagger/main_generic_hc"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "scatternauts_sg_donor:item/dagger/_dagger_blade",
+        "sprite": "silentgear:item/dagger/main_generic_lc"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/dagger/main_splotches"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "scatternauts_sg_donor:item/dagger/_dagger_handle",
+        "sprite": "silentgear:item/dagger/rod_generic_hc"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "scatternauts_sg_donor:item/dagger/_dagger_handle",
+        "sprite": "silentgear:item/dagger/rod_generic_lc"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/dagger/tip_sharp"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/dagger/tip_smooth"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/excavator/_highlight"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "scatternauts_sg_donor:item/excavator/_excavator_binding",
+        "sprite": "silentgear:item/excavator/binding_generic"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/excavator/broken/_highlight"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "scatternauts_sg_donor:item/excavator/_excavator_head_broken",
+        "sprite": "silentgear:item/excavator/broken/main_generic_hc"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "scatternauts_sg_donor:item/excavator/_excavator_head_broken",
+        "sprite": "silentgear:item/excavator/broken/main_generic_lc"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/excavator/broken/main_splotches"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/excavator/broken/tip_sharp"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/excavator/broken/tip_smooth"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "scatternauts_sg_donor:item/excavator/_excavator_grip",
+        "sprite": "silentgear:item/excavator/grip_wool"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "scatternauts_sg_donor:item/excavator/_excavator_head",
+        "sprite": "silentgear:item/excavator/main_generic_hc"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "scatternauts_sg_donor:item/excavator/_excavator_head",
+        "sprite": "silentgear:item/excavator/main_generic_lc"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/excavator/main_splotches"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/excavator/road_maker"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "scatternauts_sg_donor:item/excavator/_excavator_handle",
+        "sprite": "silentgear:item/excavator/rod_generic_hc"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "scatternauts_sg_donor:item/excavator/_excavator_handle",
+        "sprite": "silentgear:item/excavator/rod_generic_lc"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/excavator/tip_sharp"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/excavator/tip_smooth"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/excavator/wide_plate"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/spear/_highlight"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "scatternauts_sg_donor:item/javelin/_javelin_accessory",
+        "sprite": "silentgear:item/spear/binding_generic"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/spear/broken/_highlight"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "scatternauts_sg_donor:item/javelin/_javelin_head_broken",
+        "sprite": "silentgear:item/spear/broken/main_generic_hc"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "scatternauts_sg_donor:item/javelin/_javelin_head_broken",
+        "sprite": "silentgear:item/spear/broken/main_generic_lc"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/spear/broken/main_splotches"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/spear/broken/tip_sharp"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/spear/broken/tip_smooth"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/spear/grip_wool"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "scatternauts_sg_donor:item/javelin/_javelin_head",
+        "sprite": "silentgear:item/spear/main_generic_hc"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "scatternauts_sg_donor:item/javelin/_javelin_head",
+        "sprite": "silentgear:item/spear/main_generic_lc"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/spear/main_splotches"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "scatternauts_sg_donor:item/javelin/_javelin_handle",
+        "sprite": "silentgear:item/spear/rod_generic_hc"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "scatternauts_sg_donor:item/javelin/_javelin_handle",
+        "sprite": "silentgear:item/spear/rod_generic_lc"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/spear/tip_iron"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/spear/tip_sharp"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/spear/tip_smooth"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/sickle/_highlight"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "scatternauts_sg_donor:item/scythe/_scythe_binding",
+        "sprite": "silentgear:item/sickle/binding_generic"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/sickle/broken/_highlight"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "scatternauts_sg_donor:item/scythe/_scythe_head_broken",
+        "sprite": "silentgear:item/sickle/broken/main_generic_hc"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "scatternauts_sg_donor:item/scythe/_scythe_head_broken",
+        "sprite": "silentgear:item/sickle/broken/main_generic_lc"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/sickle/broken/main_splotches"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/sickle/broken/tip_sharp"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/sickle/broken/tip_smooth"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "scatternauts_sg_donor:item/scythe/_scythe_accessory",
+        "sprite": "silentgear:item/sickle/grip_wool"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "scatternauts_sg_donor:item/scythe/_scythe_head",
+        "sprite": "silentgear:item/sickle/main_generic_hc"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "scatternauts_sg_donor:item/scythe/_scythe_head",
+        "sprite": "silentgear:item/sickle/main_generic_lc"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/sickle/main_splotches"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "scatternauts_sg_donor:item/scythe/_scythe_handle",
+        "sprite": "silentgear:item/sickle/rod_generic_hc"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "scatternauts_sg_donor:item/scythe/_scythe_handle",
+        "sprite": "silentgear:item/sickle/rod_generic_lc"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/sickle/tip_sharp"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/sickle/tip_smooth"
+      }
+    ],
+    "Ranged-Trial": [
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/bow/_highlight"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/bow/_highlight_1"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/bow/_highlight_2"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/bow/_highlight_3"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/bow/binding_generic"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/bow/binding_generic_1"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/bow/binding_generic_2"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/bow/binding_generic_3"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "scatternauts_sg_donor:item/shortbow/_bowstring",
+        "sprite": "silentgear:item/bow/bowstring_string"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "scatternauts_sg_donor:item/shortbow/_bowstring_1",
+        "sprite": "silentgear:item/bow/bowstring_string_1"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "scatternauts_sg_donor:item/shortbow/_bowstring_2",
+        "sprite": "silentgear:item/bow/bowstring_string_2"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "scatternauts_sg_donor:item/shortbow/_bowstring_3",
+        "sprite": "silentgear:item/bow/bowstring_string_3"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/bow/broken/_highlight"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "scatternauts_sg_donor:item/shortbow/_bowstring_broken",
+        "sprite": "silentgear:item/bow/broken/bowstring_string"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "scatternauts_sg_donor:item/shortbow/_bow_top",
+        "sprite": "silentgear:item/bow/broken/main_generic_hc"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "scatternauts_sg_donor:item/shortbow/_bow_top",
+        "sprite": "silentgear:item/bow/broken/main_generic_lc"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/bow/broken/main_splotches"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/bow/broken/tip_sharp"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/bow/broken/tip_smooth"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/bow/grip_wool"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/bow/grip_wool_1"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/bow/grip_wool_2"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/bow/grip_wool_3"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "scatternauts_sg_donor:item/shortbow/_bow_top",
+        "sprite": "silentgear:item/bow/main_generic_hc"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "scatternauts_sg_donor:item/shortbow/_bow_top_1",
+        "sprite": "silentgear:item/bow/main_generic_hc_1"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "scatternauts_sg_donor:item/shortbow/_bow_top_2",
+        "sprite": "silentgear:item/bow/main_generic_hc_2"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "scatternauts_sg_donor:item/shortbow/_bow_top_3",
+        "sprite": "silentgear:item/bow/main_generic_hc_3"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "scatternauts_sg_donor:item/shortbow/_bow_top",
+        "sprite": "silentgear:item/bow/main_generic_lc"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "scatternauts_sg_donor:item/shortbow/_bow_top_1",
+        "sprite": "silentgear:item/bow/main_generic_lc_1"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "scatternauts_sg_donor:item/shortbow/_bow_top_2",
+        "sprite": "silentgear:item/bow/main_generic_lc_2"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "scatternauts_sg_donor:item/shortbow/_bow_top_3",
+        "sprite": "silentgear:item/bow/main_generic_lc_3"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/bow/main_splotches"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/bow/main_splotches_1"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/bow/main_splotches_2"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/bow/main_splotches_3"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "scatternauts_sg_donor:item/shortbow/_bow_bottom",
+        "sprite": "silentgear:item/bow/rod_generic_hc"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "scatternauts_sg_donor:item/shortbow/_bow_bottom_1",
+        "sprite": "silentgear:item/bow/rod_generic_hc_1"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "scatternauts_sg_donor:item/shortbow/_bow_bottom_2",
+        "sprite": "silentgear:item/bow/rod_generic_hc_2"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "scatternauts_sg_donor:item/shortbow/_bow_bottom_3",
+        "sprite": "silentgear:item/bow/rod_generic_hc_3"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "scatternauts_sg_donor:item/shortbow/_bow_bottom",
+        "sprite": "silentgear:item/bow/rod_generic_lc"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "scatternauts_sg_donor:item/shortbow/_bow_bottom_1",
+        "sprite": "silentgear:item/bow/rod_generic_lc_1"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "scatternauts_sg_donor:item/shortbow/_bow_bottom_2",
+        "sprite": "silentgear:item/bow/rod_generic_lc_2"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "scatternauts_sg_donor:item/shortbow/_bow_bottom_3",
+        "sprite": "silentgear:item/bow/rod_generic_lc_3"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/bow/tip_sharp"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/bow/tip_sharp_1"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/bow/tip_sharp_2"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/bow/tip_sharp_3"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/bow/tip_smooth"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/bow/tip_smooth_1"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/bow/tip_smooth_2"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/bow/tip_smooth_3"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/crossbow/_highlight"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/crossbow/_highlight_1"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/crossbow/_highlight_2"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/crossbow/_highlight_3"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "scatternauts_sg_donor:item/crossbow/_crossbow_binding",
+        "sprite": "silentgear:item/crossbow/binding_generic"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "scatternauts_sg_donor:item/crossbow/_crossbow_binding",
+        "sprite": "silentgear:item/crossbow/binding_generic_1"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "scatternauts_sg_donor:item/crossbow/_crossbow_binding",
+        "sprite": "silentgear:item/crossbow/binding_generic_2"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "scatternauts_sg_donor:item/crossbow/_crossbow_binding",
+        "sprite": "silentgear:item/crossbow/binding_generic_3"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "scatternauts_sg_donor:item/crossbow/_crossbow_string",
+        "sprite": "silentgear:item/crossbow/bowstring_string"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "scatternauts_sg_donor:item/crossbow/_crossbow_string_1",
+        "sprite": "silentgear:item/crossbow/bowstring_string_1"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "scatternauts_sg_donor:item/crossbow/_crossbow_string_2",
+        "sprite": "silentgear:item/crossbow/bowstring_string_2"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "scatternauts_sg_donor:item/crossbow/_crossbow_string_3",
+        "sprite": "silentgear:item/crossbow/bowstring_string_3"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/crossbow/broken/_highlight"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "scatternauts_sg_donor:item/crossbow/_crossbow_string",
+        "sprite": "silentgear:item/crossbow/broken/bowstring_string"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "scatternauts_sg_donor:item/crossbow/_crossbow_bow",
+        "sprite": "silentgear:item/crossbow/broken/main_generic_hc"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "scatternauts_sg_donor:item/crossbow/_crossbow_bow",
+        "sprite": "silentgear:item/crossbow/broken/main_generic_lc"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/crossbow/broken/main_splotches"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/crossbow/broken/tip_sharp"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/crossbow/broken/tip_smooth"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/crossbow/grip_wool"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/crossbow/grip_wool_1"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/crossbow/grip_wool_2"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/crossbow/grip_wool_3"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "scatternauts_sg_donor:item/crossbow/_crossbow_bow",
+        "sprite": "silentgear:item/crossbow/main_generic_hc"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "scatternauts_sg_donor:item/crossbow/_crossbow_bow_1",
+        "sprite": "silentgear:item/crossbow/main_generic_hc_1"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "scatternauts_sg_donor:item/crossbow/_crossbow_bow_2",
+        "sprite": "silentgear:item/crossbow/main_generic_hc_2"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "scatternauts_sg_donor:item/crossbow/_crossbow_bow_3",
+        "sprite": "silentgear:item/crossbow/main_generic_hc_3"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "scatternauts_sg_donor:item/crossbow/_crossbow_bow",
+        "sprite": "silentgear:item/crossbow/main_generic_lc"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "scatternauts_sg_donor:item/crossbow/_crossbow_bow_1",
+        "sprite": "silentgear:item/crossbow/main_generic_lc_1"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "scatternauts_sg_donor:item/crossbow/_crossbow_bow_2",
+        "sprite": "silentgear:item/crossbow/main_generic_lc_2"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "scatternauts_sg_donor:item/crossbow/_crossbow_bow_3",
+        "sprite": "silentgear:item/crossbow/main_generic_lc_3"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/crossbow/main_splotches"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/crossbow/main_splotches_1"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/crossbow/main_splotches_2"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/crossbow/main_splotches_3"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "scatternauts_sg_donor:item/crossbow/_crossbow_body",
+        "sprite": "silentgear:item/crossbow/rod_generic_hc"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "scatternauts_sg_donor:item/crossbow/_crossbow_body",
+        "sprite": "silentgear:item/crossbow/rod_generic_hc_1"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "scatternauts_sg_donor:item/crossbow/_crossbow_body",
+        "sprite": "silentgear:item/crossbow/rod_generic_hc_2"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "scatternauts_sg_donor:item/crossbow/_crossbow_body",
+        "sprite": "silentgear:item/crossbow/rod_generic_hc_3"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "scatternauts_sg_donor:item/crossbow/_crossbow_body",
+        "sprite": "silentgear:item/crossbow/rod_generic_lc"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "scatternauts_sg_donor:item/crossbow/_crossbow_body",
+        "sprite": "silentgear:item/crossbow/rod_generic_lc_1"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "scatternauts_sg_donor:item/crossbow/_crossbow_body",
+        "sprite": "silentgear:item/crossbow/rod_generic_lc_2"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "scatternauts_sg_donor:item/crossbow/_crossbow_body",
+        "sprite": "silentgear:item/crossbow/rod_generic_lc_3"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "scatternauts_sg_donor:item/crossbow/_crossbow_body",
+        "sprite": "silentgear:item/crossbow/rod_iron"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/crossbow/sight"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/crossbow/tip_sharp"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/crossbow/tip_sharp_1"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/crossbow/tip_sharp_2"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/crossbow/tip_sharp_3"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/crossbow/tip_smooth"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/crossbow/tip_smooth_1"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/crossbow/tip_smooth_2"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/crossbow/tip_smooth_3"
+      }
+    ],
+    "Additional-Trial": [
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/paxel/_highlight"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "scatternauts_sg_donor:item/pickmattock/_pickmattock_accessory",
+        "sprite": "silentgear:item/paxel/binding_generic"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/paxel/broken/_highlight"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "scatternauts_sg_donor:item/pickmattock/_pickmattock_head_broken",
+        "sprite": "silentgear:item/paxel/broken/main_generic_hc"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "scatternauts_sg_donor:item/pickmattock/_pickmattock_head_broken",
+        "sprite": "silentgear:item/paxel/broken/main_generic_lc"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/paxel/broken/main_splotches"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/paxel/broken/tip_sharp"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/paxel/broken/tip_smooth"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "scatternauts_sg_donor:item/pickmattock/_pickmattock_back",
+        "sprite": "silentgear:item/paxel/grip_wool"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "scatternauts_sg_donor:item/pickmattock/_pickmattock_head",
+        "sprite": "silentgear:item/paxel/main_generic_hc"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "scatternauts_sg_donor:item/pickmattock/_pickmattock_head",
+        "sprite": "silentgear:item/paxel/main_generic_lc"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/paxel/main_splotches"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "scatternauts_sg_donor:item/pickmattock/_pickmattock_handle",
+        "sprite": "silentgear:item/paxel/rod_generic_hc"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "scatternauts_sg_donor:item/pickmattock/_pickmattock_handle",
+        "sprite": "silentgear:item/paxel/rod_generic_lc"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/paxel/tip_sharp"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/paxel/tip_smooth"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/katana/_highlight"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "scatternauts_sg_donor:item/longsword/_longsword_accessory",
+        "sprite": "silentgear:item/katana/binding_generic"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/katana/broken/_highlight"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "scatternauts_sg_donor:item/longsword/_longsword_blade_broken",
+        "sprite": "silentgear:item/katana/broken/main_generic_hc"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "scatternauts_sg_donor:item/longsword/_longsword_blade_broken",
+        "sprite": "silentgear:item/katana/broken/main_generic_lc"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/katana/broken/main_splotches"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/katana/broken/tip_sharp"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/katana/broken/tip_smooth"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/katana/grip_wool"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "scatternauts_sg_donor:item/longsword/_longsword_blade",
+        "sprite": "silentgear:item/katana/main_generic_hc"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "scatternauts_sg_donor:item/longsword/_longsword_blade",
+        "sprite": "silentgear:item/katana/main_generic_lc"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/katana/main_splotches"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "scatternauts_sg_donor:item/longsword/_longsword_handle",
+        "sprite": "silentgear:item/katana/rod_generic_hc"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "scatternauts_sg_donor:item/longsword/_longsword_handle",
+        "sprite": "silentgear:item/katana/rod_generic_lc"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/katana/tip_sharp"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/katana/tip_smooth"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/machete/_highlight"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "scatternauts_sg_donor:item/cleaver/_cleaver_guard",
+        "sprite": "silentgear:item/machete/binding_generic"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/machete/broken/_highlight"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "scatternauts_sg_donor:item/cleaver/_cleaver_head_broken",
+        "sprite": "silentgear:item/machete/broken/main_generic_hc"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "scatternauts_sg_donor:item/cleaver/_cleaver_head_broken",
+        "sprite": "silentgear:item/machete/broken/main_generic_lc"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/machete/broken/main_splotches"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/machete/broken/tip_sharp"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/machete/broken/tip_smooth"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "scatternauts_sg_donor:item/cleaver/_cleaver_shield",
+        "sprite": "silentgear:item/machete/grip_wool"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "scatternauts_sg_donor:item/cleaver/_cleaver_head",
+        "sprite": "silentgear:item/machete/main_generic_hc"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "scatternauts_sg_donor:item/cleaver/_cleaver_head",
+        "sprite": "silentgear:item/machete/main_generic_lc"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/machete/main_splotches"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "scatternauts_sg_donor:item/cleaver/_cleaver_handle",
+        "sprite": "silentgear:item/machete/rod_generic_hc"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "scatternauts_sg_donor:item/cleaver/_cleaver_handle",
+        "sprite": "silentgear:item/machete/rod_generic_lc"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/machete/tip_sharp"
+      },
+      {
+        "type": "minecraft:single",
+        "resource": "silentgear:item/blank",
+        "sprite": "silentgear:item/machete/tip_smooth"
+      }
+    ]
+  }
+}

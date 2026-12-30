@@ -1,0 +1,1722 @@
+{
+  "patches": {
+    "Actually Additions": [
+      {
+        "id": "8847830",
+        "filename": "[128x] Actually Additions BDCraft - 1.21.zip",
+        "resolution": 128,
+        "release_priority": 1,
+        "legacy": false,
+        "size": 7671436,
+        "sha256": "cb26a0ce922ee7d3d67a46b1333c7326f532b6825a37c50eb0ae6ac2552198ac",
+        "url": "https://edge.forgecdn.net/files/8847/830/%5B128x%5D%20Actually%20Additions%20BDCraft%20-%201.21.zip",
+        "old_bundle_member": "128x/[128x] Actually Additions BDCraft - 1.21.zip"
+      },
+      {
+        "id": "8847832",
+        "filename": "[32x] Actually Additions BDCraft - 1.21.zip",
+        "resolution": 32,
+        "release_priority": 1,
+        "legacy": false,
+        "size": 2450633,
+        "sha256": "c3e5ec0b6a65ab61e52df536399581f8c1b93f7260663413e5ecf54736dfe09b",
+        "url": "https://edge.forgecdn.net/files/8847/832/%5B32x%5D%20Actually%20Additions%20BDCraft%20-%201.21.zip",
+        "old_bundle_member": "32x/[32x] Actually Additions BDCraft - 1.21.zip"
+      },
+      {
+        "id": "8847831",
+        "filename": "[64x] Actually Additions BDCraft - 1.21.zip",
+        "resolution": 64,
+        "release_priority": 1,
+        "legacy": false,
+        "size": 3892489,
+        "sha256": "51539666a715c87679dc2a711056c12337df9a6c0af2703bc34b2a738e2a9cf5",
+        "url": "https://edge.forgecdn.net/files/8847/831/%5B64x%5D%20Actually%20Additions%20BDCraft%20-%201.21.zip",
+        "old_bundle_member": "64x/[64x] Actually Additions BDCraft - 1.21.zip"
+      }
+    ],
+    "Applied Energistics 2": [
+      {
+        "id": "7523125",
+        "filename": "[128x] Applied Energistics 2 BDCraft - 1.21.zip",
+        "resolution": 128,
+        "release_priority": 1,
+        "legacy": false,
+        "size": 5675961,
+        "sha256": "7ae769273fa525ce3827160ad435316eec2fe73f888490b1ac1cc7cd13b7684e",
+        "url": "https://edge.forgecdn.net/files/7523/125/%5B128x%5D%20Applied%20Energistics%202%20BDCraft%20-%201.21.zip",
+        "old_bundle_member": "128x/[128x] Applied Energistics 2 BDCraft - 1.21.zip"
+      },
+      {
+        "id": "7523127",
+        "filename": "[64x] Applied Energistics 2 BDCraft - 1.21.zip",
+        "resolution": 64,
+        "release_priority": 1,
+        "legacy": false,
+        "size": 4161688,
+        "sha256": "37304f9d6ce4594cdc5f647170c845146ce443d59f451255606994086181f4cd",
+        "url": "https://edge.forgecdn.net/files/7523/127/%5B64x%5D%20Applied%20Energistics%202%20BDCraft%20-%201.21.zip",
+        "old_bundle_member": "64x/[64x] Applied Energistics 2 BDCraft - 1.21.zip"
+      }
+    ],
+    "Create 6": [
+      {
+        "id": "7485409",
+        "filename": "[128x] Create 6 BDCraft - 1.21.zip",
+        "resolution": 128,
+        "release_priority": 1,
+        "legacy": false,
+        "size": 48951995,
+        "sha256": "4c8639e6d6b9754b326386ccb048ebd21693e140745fdfa2c1d0100f76dc4549",
+        "url": "https://edge.forgecdn.net/files/7485/409/%5B128x%5D%20Create%206%20BDCraft%20-%201.21.zip",
+        "old_bundle_member": "128x/[128x] Create 6 BDCraft - 1.21.zip"
+      },
+      {
+        "id": "7485414",
+        "filename": "[64x] Create 6 BDCraft - 1.21.zip",
+        "resolution": 64,
+        "release_priority": 1,
+        "legacy": false,
+        "size": 36742740,
+        "sha256": "24b17bd21a92fc2fd31d9cd8e70e1594c8011fc8b6b5af041588203fe2510225",
+        "url": "https://edge.forgecdn.net/files/7485/414/%5B64x%5D%20Create%206%20BDCraft%20-%201.21.zip",
+        "old_bundle_member": "64x/[64x] Create 6 BDCraft - 1.21.zip"
+      }
+    ],
+    "Create 6 Crafts and Additions": [
+      {
+        "id": "7577522",
+        "filename": "[128x] Create 6 Crafts and Additions BDCraft - 1.20-1.21.zip",
+        "resolution": 128,
+        "release_priority": 1,
+        "legacy": false,
+        "size": 4766634,
+        "sha256": "ca310319f12c68e27c21aa3ed7523195cf465ffc5a8c4aa1e2e339c779c323ba",
+        "url": "https://edge.forgecdn.net/files/7577/522/%5B128x%5D%20Create%206%20Crafts%20and%20Additions%20BDCraft%20-%201.20-1.21.zip",
+        "old_bundle_member": "128x/[128x] Create 6 Crafts and Additions BDCraft - 1.20-1.21.zip"
+      },
+      {
+        "id": "7577523",
+        "filename": "[64x] Create 6 Crafts and Additions BDCraft - 1.20-1.21.zip",
+        "resolution": 64,
+        "release_priority": 1,
+        "legacy": false,
+        "size": 1707536,
+        "sha256": "feafa74aa89dc3613c589e069e4ca4af2d54ccf6aef4ee1af0e341ed48e2627a",
+        "url": "https://edge.forgecdn.net/files/7577/523/%5B64x%5D%20Create%206%20Crafts%20and%20Additions%20BDCraft%20-%201.20-1.21.zip",
+        "old_bundle_member": "64x/[64x] Create 6 Crafts and Additions BDCraft - 1.20-1.21.zip"
+      }
+    ],
+    "Create Bells and Whistles": [
+      {
+        "id": "7295609",
+        "filename": "[128x] Create Bells and Whistles BDCraft - 1.21.zip",
+        "resolution": 128,
+        "release_priority": 1,
+        "legacy": false,
+        "size": 389480,
+        "sha256": "6c09ecda4eaa71a4c18f82c9f51db37d4e33634327b754732db9c22fa5e82b8f",
+        "url": "https://edge.forgecdn.net/files/7295/609/%5B128x%5D%20Create%20Bells%20and%20Whistles%20BDCraft%20-%201.21.zip",
+        "old_bundle_member": "128x/[128x] Create Bells and Whistles BDCraft - 1.21.zip"
+      },
+      {
+        "id": "7295610",
+        "filename": "[64x] Create Bells and Whistles BDCraft - 1.21.zip",
+        "resolution": 64,
+        "release_priority": 1,
+        "legacy": false,
+        "size": 238895,
+        "sha256": "a23806bf1d4d7c9542cccff54db1da05f4ed57c11ee94a5607de4c6aca7f4ac1",
+        "url": "https://edge.forgecdn.net/files/7295/610/%5B64x%5D%20Create%20Bells%20and%20Whistles%20BDCraft%20-%201.21.zip",
+        "old_bundle_member": "64x/[64x] Create Bells and Whistles BDCraft - 1.21.zip"
+      }
+    ],
+    "Create Copycats+": [
+      {
+        "id": "7296023",
+        "filename": "[128x] Create Copycats+ BDCraft - 1.21.zip",
+        "resolution": 128,
+        "release_priority": 1,
+        "legacy": false,
+        "size": 131375,
+        "sha256": "2856f0bf6810115e281aecbf8f095b7cd3f8d7cc884169f9a369714cf86978b2",
+        "url": "https://edge.forgecdn.net/files/7296/23/%5B128x%5D%20Create%20Copycats%2B%20BDCraft%20-%201.21.zip",
+        "old_bundle_member": "128x/[128x] Create Copycats+ BDCraft - 1.21.zip"
+      },
+      {
+        "id": "7296024",
+        "filename": "[64x] Create Copycats+ BDCraft - 1.21.zip",
+        "resolution": 64,
+        "release_priority": 1,
+        "legacy": false,
+        "size": 89077,
+        "sha256": "1818fba38c9ebca84532328d08978ff2f50d6bff3f0213abbd7dcd68f9f0becc",
+        "url": "https://edge.forgecdn.net/files/7296/24/%5B64x%5D%20Create%20Copycats%2B%20BDCraft%20-%201.21.zip",
+        "old_bundle_member": "64x/[64x] Create Copycats+ BDCraft - 1.21.zip"
+      }
+    ],
+    "Entangled": [
+      {
+        "id": "7343127",
+        "filename": "[128x] Entangled BDCraft - 1.21.zip",
+        "resolution": 128,
+        "release_priority": 1,
+        "legacy": false,
+        "size": 40158,
+        "sha256": "74396e1982927fb8fdf79e30b69232bb4ed9b5ecae9544c68c08238b86a23499",
+        "url": "https://edge.forgecdn.net/files/7343/127/%5B128x%5D%20Entangled%20BDCraft%20-%201.21.zip",
+        "old_bundle_member": "128x/[128x] Entangled BDCraft - 1.21.zip"
+      },
+      {
+        "id": "7343129",
+        "filename": "[64x] Entangled BDCraft - 1.21.zip",
+        "resolution": 64,
+        "release_priority": 1,
+        "legacy": false,
+        "size": 30033,
+        "sha256": "b7b076788793be6cc3e94a64979c6ef807c3bf4ef875edc00eed3567d9420097",
+        "url": "https://edge.forgecdn.net/files/7343/129/%5B64x%5D%20Entangled%20BDCraft%20-%201.21.zip",
+        "old_bundle_member": "64x/[64x] Entangled BDCraft - 1.21.zip"
+      }
+    ],
+    "Farmers Delight": [
+      {
+        "id": "6019068",
+        "filename": "[128x] Farmers Delight BDCraft - 1.21.zip",
+        "resolution": 128,
+        "release_priority": 1,
+        "legacy": false,
+        "size": 4306649,
+        "sha256": "40a34156724c2d78f0bb3095ea512a34b0a41cd295c243044e42e44a6ed210d4",
+        "url": "https://edge.forgecdn.net/files/6019/68/%5B128x%5D%20Farmers%20Delight%20BDCraft%20-%201.21.zip",
+        "old_bundle_member": "128x/[128x] Farmers Delight BDCraft - 1.21.zip"
+      },
+      {
+        "id": "9170944",
+        "filename": "[32x] Farmers Delight BDCraft - 1.21.zip",
+        "resolution": 32,
+        "release_priority": 1,
+        "legacy": false,
+        "size": 2106822,
+        "sha256": "5138d769d38921e688537b42ad9b54c7bfe93b5a2f5b9604d3a70bc327977ff6",
+        "url": "https://edge.forgecdn.net/files/9170/944/%5B32x%5D%20Farmers%20Delight%20BDCraft%20-%201.21.zip",
+        "old_bundle_member": "32x/[32x] Farmers Delight BDCraft - 1.21.zip"
+      },
+      {
+        "id": "6019071",
+        "filename": "[64x] Farmers Delight BDCraft - 1.21.zip",
+        "resolution": 64,
+        "release_priority": 1,
+        "legacy": false,
+        "size": 2538069,
+        "sha256": "c5a256ebffc766cd67fb27ad280b01215664fd8bc3eaaccdd9b238dcde4edb7b",
+        "url": "https://edge.forgecdn.net/files/6019/71/%5B64x%5D%20Farmers%20Delight%20BDCraft%20-%201.21.zip",
+        "old_bundle_member": "64x/[64x] Farmers Delight BDCraft - 1.21.zip"
+      }
+    ],
+    "LaserIO": [
+      {
+        "id": "7343150",
+        "filename": "[128x] LaserIO PureBDcraft - 1.21.zip",
+        "resolution": 128,
+        "release_priority": 1,
+        "legacy": false,
+        "size": 1600529,
+        "sha256": "7f8bc49981ef3af60256dec0aa73aad7e0635fa247ba7baa7d8f177601efcd6d",
+        "url": "https://edge.forgecdn.net/files/7343/150/%5B128x%5D%20LaserIO%20PureBDcraft%20-%201.21.zip",
+        "old_bundle_member": "128x/[128x] LaserIO PureBDcraft - 1.21.zip"
+      },
+      {
+        "id": "7343151",
+        "filename": "[64x] LaserIO PureBDcraft - 1.21.zip",
+        "resolution": 64,
+        "release_priority": 1,
+        "legacy": false,
+        "size": 1074035,
+        "sha256": "6258adce6f7d59bf48d560b1d760398cc173f985beaeaa855cd20261029a9b37",
+        "url": "https://edge.forgecdn.net/files/7343/151/%5B64x%5D%20LaserIO%20PureBDcraft%20-%201.21.zip",
+        "old_bundle_member": "64x/[64x] LaserIO PureBDcraft - 1.21.zip"
+      }
+    ],
+    "Mining Gadgets": [
+      {
+        "id": "7573503",
+        "filename": "[128x] Mining Gadgets BDCraft - 1.20-1.21.zip.zip",
+        "resolution": 128,
+        "release_priority": 1,
+        "legacy": false,
+        "size": 1051432,
+        "sha256": "93a8294129f607df32dc148132e6d6ed85d16408a318e42f7088315379a23675",
+        "url": "https://edge.forgecdn.net/files/7573/503/%5B128x%5D%20Mining%20Gadgets%20BDCraft%20-%201.20-1.21.zip.zip",
+        "old_bundle_member": "128x/[128x] Mining Gadgets BDCraft - 1.20-1.21.zip.zip"
+      },
+      {
+        "id": "7573507",
+        "filename": "[32x] Mining Gadgets BDCraft - 1.20-1.21.zip.zip",
+        "resolution": 32,
+        "release_priority": 1,
+        "legacy": false,
+        "size": 268424,
+        "sha256": "6ec71e8306f6c506a098e0a89e2c70aaf390733a45702d009419a29bf1f9122f",
+        "url": "https://edge.forgecdn.net/files/7573/507/%5B32x%5D%20Mining%20Gadgets%20BDCraft%20-%201.20-1.21.zip.zip",
+        "old_bundle_member": "32x/[32x] Mining Gadgets BDCraft - 1.20-1.21.zip.zip"
+      },
+      {
+        "id": "7573505",
+        "filename": "[64x] Mining Gadgets BDCraft - 1.20-1.21.zip.zip",
+        "resolution": 64,
+        "release_priority": 1,
+        "legacy": false,
+        "size": 494150,
+        "sha256": "dcbe165a007bf1b272a42e00fbd0a7dfe2c2ec8e62f9762cb0d040658afffc47",
+        "url": "https://edge.forgecdn.net/files/7573/505/%5B64x%5D%20Mining%20Gadgets%20BDCraft%20-%201.20-1.21.zip.zip",
+        "old_bundle_member": "64x/[64x] Mining Gadgets BDCraft - 1.20-1.21.zip.zip"
+      }
+    ],
+    "Powah!": [
+      {
+        "id": "7631475",
+        "filename": "[128x] Powah! BDCraft - 1.20-1.21.zip",
+        "resolution": 128,
+        "release_priority": 1,
+        "legacy": false,
+        "size": 2271028,
+        "sha256": "ed882bcd9ca2a7e2dfbe47aad8d270bc2bfc0b4e7499042aa8e2c20b719f4569",
+        "url": "https://edge.forgecdn.net/files/7631/475/%5B128x%5D%20Powah%21%20BDCraft%20-%201.20-1.21.zip",
+        "old_bundle_member": "128x/[128x] Powah! BDCraft - 1.20-1.21.zip"
+      },
+      {
+        "id": "7631476",
+        "filename": "[64x] Powah! BDCraft - 1.20-1.21.zip",
+        "resolution": 64,
+        "release_priority": 1,
+        "legacy": false,
+        "size": 1536301,
+        "sha256": "6391381f4c214a9fc1dd583365715eb1a8e5d6a984eb3bf8204b9797f74761d7",
+        "url": "https://edge.forgecdn.net/files/7631/476/%5B64x%5D%20Powah%21%20BDCraft%20-%201.20-1.21.zip",
+        "old_bundle_member": "64x/[64x] Powah! BDCraft - 1.20-1.21.zip"
+      }
+    ],
+    "RS Quartz Arsenal": [
+      {
+        "id": "7456848",
+        "filename": "[128x] RS Quartz Arsenal BDCraft - 1.21.zip",
+        "resolution": 128,
+        "release_priority": 1,
+        "legacy": false,
+        "size": 21306,
+        "sha256": "838fb7cb07fc871426860a2966f10e69f75d0e29849c07846eeb776fde897dfa",
+        "url": "https://edge.forgecdn.net/files/7456/848/%5B128x%5D%20RS%20Quartz%20Arsenal%20BDCraft%20-%201.21.zip",
+        "old_bundle_member": "128x/[128x] RS Quartz Arsenal BDCraft - 1.21.zip"
+      },
+      {
+        "id": "7456847",
+        "filename": "[256x] RS Quartz Arsenal BDCraft - 1.21.zip",
+        "resolution": 256,
+        "release_priority": 1,
+        "legacy": false,
+        "size": 29880,
+        "sha256": "db073a1d666c26ed366eddab780ec8df6fd4248773481444ef358086e77f5831",
+        "url": "https://edge.forgecdn.net/files/7456/847/%5B256x%5D%20RS%20Quartz%20Arsenal%20BDCraft%20-%201.21.zip",
+        "old_bundle_member": "256x/[256x] RS Quartz Arsenal BDCraft - 1.21.zip"
+      },
+      {
+        "id": "7456851",
+        "filename": "[64x] RS Quartz Arsenal BDCraft - 1.21.zip",
+        "resolution": 64,
+        "release_priority": 1,
+        "legacy": false,
+        "size": 16387,
+        "sha256": "3104566e683c944bedfdabc42bd98829a23bd944b3139a1cc8504cc91cb19fca",
+        "url": "https://edge.forgecdn.net/files/7456/851/%5B64x%5D%20RS%20Quartz%20Arsenal%20BDCraft%20-%201.21.zip",
+        "old_bundle_member": "64x/[64x] RS Quartz Arsenal BDCraft - 1.21.zip"
+      }
+    ],
+    "Refined Storage": [
+      {
+        "id": "7456769",
+        "filename": "[128x] Refined Storage BDCraft - 1.21.zip",
+        "resolution": 128,
+        "release_priority": 1,
+        "legacy": false,
+        "size": 5570144,
+        "sha256": "4353273b2c1c2ed03688c5db67f451cc5dde51416f737364d2ad0bf892b7156d",
+        "url": "https://edge.forgecdn.net/files/7456/769/%5B128x%5D%20Refined%20Storage%20BDCraft%20-%201.21.zip",
+        "old_bundle_member": "128x/[128x] Refined Storage BDCraft - 1.21.zip"
+      },
+      {
+        "id": "7456770",
+        "filename": "[64x] Refined Storage BDCraft - 1.21.zip",
+        "resolution": 64,
+        "release_priority": 1,
+        "legacy": false,
+        "size": 4344351,
+        "sha256": "c35b9aa300efcc8a21899fe3ff7cc528c6058bca36a844bd85cc1e1301d93cf5",
+        "url": "https://edge.forgecdn.net/files/7456/770/%5B64x%5D%20Refined%20Storage%20BDCraft%20-%201.21.zip",
+        "old_bundle_member": "64x/[64x] Refined Storage BDCraft - 1.21.zip"
+      }
+    ],
+    "Waystones": [
+      {
+        "id": "7380277",
+        "filename": "[128x] Waystones BDCraft - 1.21.zip",
+        "resolution": 128,
+        "release_priority": 1,
+        "legacy": false,
+        "size": 808843,
+        "sha256": "38b884125bde2ee38d991d3d293b6ae37869672682f7a7dbd91c7cae274a64d2",
+        "url": "https://edge.forgecdn.net/files/7380/277/%5B128x%5D%20Waystones%20BDCraft%20-%201.21.zip",
+        "old_bundle_member": "128x/[128x] Waystones BDCraft - 1.21.zip"
+      },
+      {
+        "id": "7380281",
+        "filename": "[64x] Waystones BDCraft - 1.21.zip",
+        "resolution": 64,
+        "release_priority": 1,
+        "legacy": false,
+        "size": 499315,
+        "sha256": "2a48705f4ccf0e926dbfc6d042d2b93bf1edbfc8aa662f58c5c157089e083613",
+        "url": "https://edge.forgecdn.net/files/7380/281/%5B64x%5D%20Waystones%20BDCraft%20-%201.21.zip",
+        "old_bundle_member": "64x/[64x] Waystones BDCraft - 1.21.zip"
+      }
+    ],
+    "Ars Nouveau": [
+      {
+        "id": "9503628",
+        "filename": "32x-Ars-Nouveau-BDCraft-1.21.zip",
+        "resolution": 32,
+        "release_priority": 1,
+        "legacy": false,
+        "size": 5196782,
+        "sha256": "319463f8a57dc9ad7ec5dbb9b9b7411c521fb0fc9e437f4f54ca7a78ef34de1a",
+        "url": "https://edge.forgecdn.net/files/9503/628/32x-Ars-Nouveau-BDCraft-1.21.zip",
+        "old_bundle_member": "32x/32x-Ars-Nouveau-BDCraft-1.21.zip"
+      }
+    ],
+    "AdvancedAE": [
+      {
+        "id": "8986470",
+        "filename": "[32x] AdvancedAE BDCraft - 1.21.zip",
+        "resolution": 32,
+        "release_priority": 1,
+        "legacy": false,
+        "size": 729552,
+        "sha256": "8be0a461ccb408b7f468c8c41e4dd7a0f62b990a35bebca4fb1ddacb8437e80e",
+        "url": "https://edge.forgecdn.net/files/8986/470/%5B32x%5D%20AdvancedAE%20BDCraft%20-%201.21.zip",
+        "old_bundle_member": "32x/[32x] AdvancedAE BDCraft - 1.21.zip"
+      }
+    ],
+    "Apotheosis": [
+      {
+        "id": "9043851",
+        "filename": "[32x] Apotheosis 8.9 BDCraft - 1.21.zip",
+        "resolution": 32,
+        "release_priority": 1,
+        "legacy": false,
+        "size": 3517369,
+        "sha256": "e4014d51bf13762c6c4f67e17a93377e153ccfefdb2257b7516878f1e12f3e61",
+        "url": "https://edge.forgecdn.net/files/9043/851/%5B32x%5D%20Apotheosis%208.9%20BDCraft%20-%201.21.zip",
+        "old_bundle_member": "32x/[32x] Apotheosis 8.9 BDCraft - 1.21.zip"
+      },
+      {
+        "id": "7461928",
+        "filename": "Apotheosis 128x MC 1 21.zip",
+        "resolution": 128,
+        "release_priority": 0,
+        "legacy": true,
+        "size": 3151347,
+        "sha256": "4103e290001118382af00e6a08244622c530f027700875e63beb0a0ef0af8822",
+        "url": "https://edge.forgecdn.net/files/7461/928/Apotheosis%20128x%20MC%201%2021.zip",
+        "old_bundle_member": "Older-Apotheosis-Release/128x/Apotheosis 128x MC 1 21.zip"
+      },
+      {
+        "id": "7461930",
+        "filename": "Apotheosis 64x MC 1 21.zip",
+        "resolution": 64,
+        "release_priority": 0,
+        "legacy": true,
+        "size": 3085107,
+        "sha256": "0bb02eb4aa520d86af5a305d1abef11f609609848fc5c45976070e8690898dd7",
+        "url": "https://edge.forgecdn.net/files/7461/930/Apotheosis%2064x%20MC%201%2021.zip",
+        "old_bundle_member": "Older-Apotheosis-Release/64x/Apotheosis 64x MC 1 21.zip"
+      }
+    ],
+    "Aether": [
+      {
+        "id": "6682456",
+        "filename": "[128x] Aether BDCraft - 1.20.zip",
+        "resolution": 128,
+        "release_priority": 1,
+        "legacy": true,
+        "size": 10683220,
+        "sha256": "0352ebdf2718c1c23726faf73ae864b2b016d51d581287fe2a703214f3d9ea80",
+        "url": "https://edge.forgecdn.net/files/6682/456/%5B128x%5D%20Aether%20BDCraft%20-%201.20.zip",
+        "old_bundle_member": "Legacy-MC1.20/128x/[128x] Aether BDCraft - 1.20.zip"
+      },
+      {
+        "id": "6682459",
+        "filename": "[64x] Aether BDCraft - 1.20.zip",
+        "resolution": 64,
+        "release_priority": 1,
+        "legacy": true,
+        "size": 6915228,
+        "sha256": "eeb67059b0e9a54aab3b91726dd5919ec2140ab7d90b977b08d6ea6f227eed9e",
+        "url": "https://edge.forgecdn.net/files/6682/459/%5B64x%5D%20Aether%20BDCraft%20-%201.20.zip",
+        "old_bundle_member": "Legacy-MC1.20/64x/[64x] Aether BDCraft - 1.20.zip"
+      }
+    ],
+    "Create Enchantment Industry": [
+      {
+        "id": "5958376",
+        "filename": "[128x] Create Enchantment Industry BDCraft - 1.20.zip",
+        "resolution": 128,
+        "release_priority": 1,
+        "legacy": true,
+        "size": 426316,
+        "sha256": "8f8707cabb12e12736e068f7a995402a174b7f58eea8b3adc0b9895f99e29e29",
+        "url": "https://edge.forgecdn.net/files/5958/376/%5B128x%5D%20Create%20Enchantment%20Industry%20BDCraft%20-%201.20.zip",
+        "old_bundle_member": "Legacy-MC1.20/128x/[128x] Create Enchantment Industry BDCraft - 1.20.zip"
+      },
+      {
+        "id": "5958377",
+        "filename": "[64x] Create Enchantment Industry BDCraft - 1.20.zip",
+        "resolution": 64,
+        "release_priority": 1,
+        "legacy": true,
+        "size": 182258,
+        "sha256": "3c3d19c174bc73ca79d234d7ba96185dddf75689a7f96706581b2606bc891227",
+        "url": "https://edge.forgecdn.net/files/5958/377/%5B64x%5D%20Create%20Enchantment%20Industry%20BDCraft%20-%201.20.zip",
+        "old_bundle_member": "Legacy-MC1.20/64x/[64x] Create Enchantment Industry BDCraft - 1.20.zip"
+      }
+    ],
+    "Create Interiors": [
+      {
+        "id": "5958393",
+        "filename": "[128x] Create Interiors BDCraft - 1.20.zip",
+        "resolution": 128,
+        "release_priority": 1,
+        "legacy": true,
+        "size": 130811,
+        "sha256": "069a4b528a4145a2d0022239df2d850b0182e50ae646226393dfe323433c785e",
+        "url": "https://edge.forgecdn.net/files/5958/393/%5B128x%5D%20Create%20Interiors%20BDCraft%20-%201.20.zip",
+        "old_bundle_member": "Legacy-MC1.20/128x/[128x] Create Interiors BDCraft - 1.20.zip"
+      },
+      {
+        "id": "5958395",
+        "filename": "[64x] Create Interiors BDCraft - 1.20.zip",
+        "resolution": 64,
+        "release_priority": 1,
+        "legacy": true,
+        "size": 91548,
+        "sha256": "37ed2ee9d86176403ded0e9c62ab07ffc3aca136f4c77945c3fa7cd9442cbf8f",
+        "url": "https://edge.forgecdn.net/files/5958/395/%5B64x%5D%20Create%20Interiors%20BDCraft%20-%201.20.zip",
+        "old_bundle_member": "Legacy-MC1.20/64x/[64x] Create Interiors BDCraft - 1.20.zip"
+      }
+    ],
+    "Create Slice and Dice": [
+      {
+        "id": "5958445",
+        "filename": "[128x] Create Slice and Dice BDCraft - 1.20.zip",
+        "resolution": 128,
+        "release_priority": 1,
+        "legacy": true,
+        "size": 798582,
+        "sha256": "1e308aded8819d02b1ec66a5be9698bf0b6a2ecfe3289a9d7cea8efc3cc5743b",
+        "url": "https://edge.forgecdn.net/files/5958/445/%5B128x%5D%20Create%20Slice%20and%20Dice%20BDCraft%20-%201.20.zip",
+        "old_bundle_member": "Legacy-MC1.20/128x/[128x] Create Slice and Dice BDCraft - 1.20.zip"
+      },
+      {
+        "id": "5958446",
+        "filename": "[64x] Create Slice and Dice BDCraft - 1.20.zip",
+        "resolution": 64,
+        "release_priority": 1,
+        "legacy": true,
+        "size": 320739,
+        "sha256": "0b7af0f3166b08786840df7e82e4a2e09173dd3c64efc31558c9226bddaaa65e",
+        "url": "https://edge.forgecdn.net/files/5958/446/%5B64x%5D%20Create%20Slice%20and%20Dice%20BDCraft%20-%201.20.zip",
+        "old_bundle_member": "Legacy-MC1.20/64x/[64x] Create Slice and Dice BDCraft - 1.20.zip"
+      }
+    ],
+    "Create Steam 'n' Rails": [
+      {
+        "id": "6265987",
+        "filename": "[128x] Create Steam 'n' Rails BDCraft - 1.20.zip",
+        "resolution": 128,
+        "release_priority": 1,
+        "legacy": true,
+        "size": 23034773,
+        "sha256": "86bfc138177f3314606bd5d1a50e260149b38ac9dd7dfdd894803d65b106f6b2",
+        "url": "https://edge.forgecdn.net/files/6265/987/%5B128x%5D%20Create%20Steam%20%27n%27%20Rails%20BDCraft%20-%201.20.zip",
+        "old_bundle_member": "Legacy-MC1.20/128x/[128x] Create Steam 'n' Rails BDCraft - 1.20.zip"
+      },
+      {
+        "id": "6265988",
+        "filename": "[64x] Create Steam 'n' Rails BDCraft - 1.20.zip",
+        "resolution": 64,
+        "release_priority": 1,
+        "legacy": true,
+        "size": 15255074,
+        "sha256": "b45533c6ba9c91e02747dbc73963ef5cd144c287c5a4f0eb532113aaddd89559",
+        "url": "https://edge.forgecdn.net/files/6265/988/%5B64x%5D%20Create%20Steam%20%27n%27%20Rails%20BDCraft%20-%201.20.zip",
+        "old_bundle_member": "Legacy-MC1.20/64x/[64x] Create Steam 'n' Rails BDCraft - 1.20.zip"
+      }
+    ],
+    "Cloth Config": [
+      {
+        "id": "7667017",
+        "filename": "[512x - 32x] Cloth Config 2 BDCraft - 1.20-1.21.zip",
+        "resolution": 0,
+        "release_priority": 1,
+        "legacy": false,
+        "size": 28381,
+        "sha256": "fc82b0caa7152e0142866002d2bdbc32dff7a155edb64ceb808cd4595f507fe6",
+        "url": "https://edge.forgecdn.net/files/7667/17/%5B512x%20-%2032x%5D%20Cloth%20Config%202%20BDCraft%20-%201.20-1.21.zip",
+        "old_bundle_member": "Universal/[512x - 32x] Cloth Config 2 BDCraft - 1.20-1.21.zip"
+      }
+    ]
+  },
+  "donors": [
+    {
+      "id": "4964528",
+      "filename": "boat-64.zip",
+      "url": "https://edge.forgecdn.net/files/4964/528/PureBDcraft%2064x%20MC17.zip",
+      "sha256": "1a9afe4a977a6b3915fb36614bb9db7c1f50fa8f04ded51845ee71865f21a390",
+      "size": 208302857
+    },
+    {
+      "id": "2949729",
+      "filename": "tfc-64.zip",
+      "url": "https://edge.forgecdn.net/files/2949/729/Sphax-TFC-1.12_64x.zip",
+      "sha256": "dd9149cc2f6b9c822406c41f18fd5862e7ab2fe0a69d624be5a1dd01fdd6aab1",
+      "size": 15210312
+    }
+  ],
+  "vanilla_client": {
+    "id": "minecraft-1.21.1",
+    "version": "1.21.1",
+    "filename": "minecraft-1.21.1-client.jar",
+    "url": "https://piston-data.mojang.com/v1/objects/30c73b1c5da787909b2f73340419fdf13b9def88/client.jar",
+    "size": 26836906,
+    "sha1": "30c73b1c5da787909b2f73340419fdf13b9def88",
+    "sha256": "499f6897d1837516680f3114072d8106e11c9adcd933fe5cf051b551089b0c99",
+    "models": {
+      "assets/minecraft/models/item/template_bed.json": {
+        "sha256": "7f8d2865750dd86570fca76cdc905af069ee0c4e16d97ae0dfae89fda6be345d",
+        "reason": "Restore vanilla built-in bed item rendering; the PureBDcraft override hides beds in inventory and hand."
+      }
+    }
+  },
+  "additional_donors": {
+    "1152583": [
+      {
+        "id": "5958190",
+        "project_id": "1152583",
+        "filename": "[64x] Create Deco BDCraft - 1.20.zip",
+        "url": "https://edge.forgecdn.net/files/5958/190/%5B64x%5D%20Create%20Deco%20BDCraft%20-%201.20.zip",
+        "page": "https://www.curseforge.com/minecraft/texture-packs/create-deco-bdcraft/files/5958190",
+        "resolution": 64,
+        "sha256": "28e0c77302b9746a7733bad1dbcf7230d42a8a34a0dd122a3d6577136834bbc6",
+        "size": 3267469,
+        "profiles": {
+          "standard": [],
+          "wide": [
+            64
+          ],
+          "all": [
+            64
+          ],
+          "max": [
+            64,
+            128
+          ]
+        }
+      },
+      {
+        "id": "5958188",
+        "project_id": "1152583",
+        "filename": "[128x] Create Deco BDCraft - 1.20.zip",
+        "url": "https://edge.forgecdn.net/files/5958/188/%5B128x%5D%20Create%20Deco%20BDCraft%20-%201.20.zip",
+        "page": "https://www.curseforge.com/minecraft/texture-packs/create-deco-bdcraft/files/5958188",
+        "resolution": 128,
+        "sha256": "059aa3108abe36413a4a87b56039943df4c223e1b4e188c0c6f4aa3a8f166db4",
+        "size": 6427251,
+        "profiles": {
+          "standard": [],
+          "wide": [
+            128
+          ],
+          "all": [
+            128
+          ],
+          "max": []
+        }
+      }
+    ],
+    "1152628": [
+      {
+        "id": "7592740",
+        "project_id": "1152628",
+        "filename": "[64x] Create New Age BDCraft - 1.21.zip",
+        "url": "https://edge.forgecdn.net/files/7592/740/%5B64x%5D%20Create%20New%20Age%20BDCraft%20-%201.21.zip",
+        "page": "https://www.curseforge.com/minecraft/texture-packs/create-new-age-bdcraft/files/7592740",
+        "resolution": 64,
+        "sha256": "ce6539a8a96e840cea601e73d6bd6ae481a209ed7f18bf557ba328268230934c",
+        "size": 845445,
+        "profiles": {
+          "standard": [],
+          "wide": [],
+          "all": [],
+          "max": []
+        }
+      },
+      {
+        "id": "7592739",
+        "project_id": "1152628",
+        "filename": "[128x] Create New Age BDCraft - 1.21.zip",
+        "url": "https://edge.forgecdn.net/files/7592/739/%5B128x%5D%20Create%20New%20Age%20BDCraft%20-%201.21.zip",
+        "page": "https://www.curseforge.com/minecraft/texture-packs/create-new-age-bdcraft/files/7592739",
+        "resolution": 128,
+        "sha256": "42b917587516fab453a85eb40fc5abc022e8f578202840961816e11a750caa27",
+        "size": 1482475,
+        "profiles": {
+          "standard": [],
+          "wide": [],
+          "all": [],
+          "max": []
+        }
+      }
+    ],
+    "1397486": [
+      {
+        "id": "7377221",
+        "project_id": "1397486",
+        "filename": "[512x - 32x] JEI BDCraft - 1.20-1.21.zip",
+        "url": "https://edge.forgecdn.net/files/7377/221/%5B512x%20-%2032x%5D%20JEI%20BDCraft%20-%201.20-1.21.zip",
+        "page": "https://www.curseforge.com/minecraft/texture-packs/just-enough-items-bdcraft/files/7377221",
+        "resolution": 0,
+        "sha256": "824ec8b3a89de052e14d29d66c7060f3e686a9f8881939fd8e7cb7df853dbdee",
+        "size": 77829,
+        "profiles": {
+          "standard": [],
+          "wide": [],
+          "all": [],
+          "max": []
+        }
+      }
+    ],
+    "1406358": [
+      {
+        "id": "7343287",
+        "project_id": "1406358",
+        "filename": "[64x] Building Gadgets BDCraft - 1.21.zip",
+        "url": "https://edge.forgecdn.net/files/7343/287/%5B64x%5D%20Building%20Gadgets%20BDCraft%20-%201.21.zip",
+        "page": "https://www.curseforge.com/minecraft/texture-packs/building-gadgets-bdcraft/files/7343287",
+        "resolution": 64,
+        "sha256": "e9ee78f07d3aacbf424728f8598894589f9558f45b871b502110a24850ec1a01",
+        "size": 1046874,
+        "profiles": {
+          "standard": [
+            64
+          ],
+          "wide": [
+            64
+          ],
+          "all": [
+            64
+          ],
+          "max": [
+            64
+          ]
+        }
+      },
+      {
+        "id": "7343286",
+        "project_id": "1406358",
+        "filename": "[128x] Building Gadgets BDCraft - 1.21.zip",
+        "url": "https://edge.forgecdn.net/files/7343/286/%5B128x%5D%20Building%20Gadgets%20BDCraft%20-%201.21.zip",
+        "page": "https://www.curseforge.com/minecraft/texture-packs/building-gadgets-bdcraft/files/7343286",
+        "resolution": 128,
+        "sha256": "35baa3f1d708fb12f8aa96109cfebf5b8ef47415bfefa3f695078f9e6c690925",
+        "size": 1085822,
+        "profiles": {
+          "standard": [
+            128
+          ],
+          "wide": [
+            128
+          ],
+          "all": [
+            128
+          ],
+          "max": [
+            128
+          ]
+        }
+      }
+    ],
+    "1406386": [
+      {
+        "id": "7343441",
+        "project_id": "1406386",
+        "filename": "[64x] Thermal Extra (Fixed) BDCraft - 1.20.zip",
+        "url": "https://edge.forgecdn.net/files/7343/441/%5B64x%5D%20Thermal%20Extra%20%28Fixed%29%20BDCraft%20-%201.20.zip",
+        "page": "https://www.curseforge.com/minecraft/texture-packs/thermal-extra-bdcraft/files/7343441",
+        "resolution": 64,
+        "sha256": "1bb36d8803dc77c2b698d339d3f9ee5ee2d78d72469261c37659a62604d7a1a7",
+        "size": 4998023,
+        "profiles": {
+          "standard": [
+            64
+          ],
+          "wide": [
+            64
+          ],
+          "all": [
+            64
+          ],
+          "max": [
+            64
+          ]
+        }
+      },
+      {
+        "id": "7343438",
+        "project_id": "1406386",
+        "filename": "[128x] Thermal Extra (Fixed) BDCraft - 1.20.zip",
+        "url": "https://edge.forgecdn.net/files/7343/438/%5B128x%5D%20Thermal%20Extra%20%28Fixed%29%20BDCraft%20-%201.20.zip",
+        "page": "https://www.curseforge.com/minecraft/texture-packs/thermal-extra-bdcraft/files/7343438",
+        "resolution": 128,
+        "sha256": "1c67e667d3c7b187b1c78a60fa313158a0824598d1cfafa763fa8bbb149869fd",
+        "size": 12163156,
+        "profiles": {
+          "standard": [
+            128
+          ],
+          "wide": [
+            128
+          ],
+          "all": [
+            128
+          ],
+          "max": [
+            128
+          ]
+        }
+      }
+    ],
+    "1406399": [
+      {
+        "id": "7461652",
+        "project_id": "1406399",
+        "filename": "[64x] Thermal Series (Fixed) BDCraft - 1.20.zip",
+        "url": "https://edge.forgecdn.net/files/7461/652/%5B64x%5D%20Thermal%20Series%20%28Fixed%29%20BDCraft%20-%201.20.zip",
+        "page": "https://www.curseforge.com/minecraft/texture-packs/thermal-series-bdcraft/files/7461652",
+        "resolution": 64,
+        "sha256": "aa68f5758a9f3bf8cf3b57d5eb95d00c35824ac7a912176a3a7fea794de76ff0",
+        "size": 12218454,
+        "profiles": {
+          "standard": [
+            64
+          ],
+          "wide": [
+            64
+          ],
+          "all": [
+            64
+          ],
+          "max": [
+            64
+          ]
+        }
+      },
+      {
+        "id": "7461647",
+        "project_id": "1406399",
+        "filename": "[128x] Thermal Series (Fixed) BDCraft - 1.20.zip",
+        "url": "https://edge.forgecdn.net/files/7461/647/%5B128x%5D%20Thermal%20Series%20%28Fixed%29%20BDCraft%20-%201.20.zip",
+        "page": "https://www.curseforge.com/minecraft/texture-packs/thermal-series-bdcraft/files/7461647",
+        "resolution": 128,
+        "sha256": "0bc11e54a2e542c5c9c946d9b094009e36817f32ce87fa1eafecdbea10a7cfa2",
+        "size": 25148054,
+        "profiles": {
+          "standard": [
+            128
+          ],
+          "wide": [
+            128
+          ],
+          "all": [
+            128
+          ],
+          "max": [
+            128
+          ]
+        }
+      }
+    ],
+    "1413635": [
+      {
+        "id": "7436811",
+        "project_id": "1413635",
+        "filename": "[64x] Mekanism Tools BDCraft - 1.21.zip",
+        "url": "https://edge.forgecdn.net/files/7436/811/%5B64x%5D%20Mekanism%20Tools%20BDCraft%20-%201.21.zip",
+        "page": "https://www.curseforge.com/minecraft/texture-packs/mekanism-tools-bdcraft/files/7436811",
+        "resolution": 64,
+        "sha256": "2be889c9fb48c074e221b420e9ef792dd763bf243f78e13a694fdc2ad866f14d",
+        "size": 678455,
+        "profiles": {
+          "standard": [],
+          "wide": [],
+          "all": [],
+          "max": []
+        }
+      },
+      {
+        "id": "7436810",
+        "project_id": "1413635",
+        "filename": "[128x] Mekanism Tools BDCraft - 1.21.zip",
+        "url": "https://edge.forgecdn.net/files/7436/810/%5B128x%5D%20Mekanism%20Tools%20BDCraft%20-%201.21.zip",
+        "page": "https://www.curseforge.com/minecraft/texture-packs/mekanism-tools-bdcraft/files/7436810",
+        "resolution": 128,
+        "sha256": "0f010af420d0e2c6ff0a78ccbb8feb43ce60dbd76086e1e00dabbf5f9700024d",
+        "size": 975415,
+        "profiles": {
+          "standard": [],
+          "wide": [],
+          "all": [],
+          "max": []
+        }
+      }
+    ],
+    "1428790": [
+      {
+        "id": "7456735",
+        "project_id": "1428790",
+        "filename": "[512x - 32x] Curios BDCraft - 1.20-1.21.zip",
+        "url": "https://edge.forgecdn.net/files/7456/735/%5B512x%20-%2032x%5D%20Curios%20BDCraft%20-%201.20-1.21.zip",
+        "page": "https://www.curseforge.com/minecraft/texture-packs/curios-bdcraft/files/7456735",
+        "resolution": 0,
+        "sha256": "4b6559163671d7a096af83dd721e69c36cb0788ab573a0015a37bfee70d7dd9e",
+        "size": 89140,
+        "profiles": {
+          "standard": [],
+          "wide": [],
+          "all": [],
+          "max": []
+        }
+      }
+    ],
+    "1436163": [
+      {
+        "id": "7486401",
+        "project_id": "1436163",
+        "filename": "[64x] Reliquary BDCraft - 1.21.zip",
+        "url": "https://edge.forgecdn.net/files/7486/401/%5B64x%5D%20Reliquary%20BDCraft%20-%201.21.zip",
+        "page": "https://www.curseforge.com/minecraft/texture-packs/reliquary-reincarnations-bdcraft/files/7486401",
+        "resolution": 64,
+        "sha256": "4725d2d0c88a28b71d9bc705523e05c1aad412398d2c298a50f02c90ef7d80ca",
+        "size": 1519233,
+        "profiles": {
+          "standard": [],
+          "wide": [],
+          "all": [],
+          "max": []
+        }
+      },
+      {
+        "id": "7486397",
+        "project_id": "1436163",
+        "filename": "[128x] Reliquary BDCraft - 1.21.zip",
+        "url": "https://edge.forgecdn.net/files/7486/397/%5B128x%5D%20Reliquary%20BDCraft%20-%201.21.zip",
+        "page": "https://www.curseforge.com/minecraft/texture-packs/reliquary-reincarnations-bdcraft/files/7486397",
+        "resolution": 128,
+        "sha256": "6a0e98a7bbe9eff050300669eb4209b41db67de9971cde1fe66f70737947fbec",
+        "size": 3155184,
+        "profiles": {
+          "standard": [],
+          "wide": [],
+          "all": [],
+          "max": []
+        }
+      }
+    ],
+    "1436178": [
+      {
+        "id": "7486457",
+        "project_id": "1436178",
+        "filename": "[64x] Pams HarvestCraft 2 EXTENDED BDCraft - 1.21.zip",
+        "url": "https://edge.forgecdn.net/files/7486/457/%5B64x%5D%20Pams%20HarvestCraft%202%20EXTENDED%20BDCraft%20-%201.21.zip",
+        "page": "https://www.curseforge.com/minecraft/texture-packs/pams-harvestcraft-2-food-extended-bdcraft/files/7486457",
+        "resolution": 64,
+        "sha256": "473d0ffadbf9aee4ab8e044ff9be2888b93be629968c28d21a019cb356836127",
+        "size": 8524038,
+        "profiles": {
+          "standard": [],
+          "wide": [],
+          "all": [],
+          "max": []
+        }
+      },
+      {
+        "id": "7486455",
+        "project_id": "1436178",
+        "filename": "[128x] Pams HarvestCraft 2 EXTENDED BDCraft - 1.21.zip",
+        "url": "https://edge.forgecdn.net/files/7486/455/%5B128x%5D%20Pams%20HarvestCraft%202%20EXTENDED%20BDCraft%20-%201.21.zip",
+        "page": "https://www.curseforge.com/minecraft/texture-packs/pams-harvestcraft-2-food-extended-bdcraft/files/7486455",
+        "resolution": 128,
+        "sha256": "f278019fe1ce9356146640ddfd9c4f64145dfd7db3777240c0ee2a2cd8291ceb",
+        "size": 10334628,
+        "profiles": {
+          "standard": [],
+          "wide": [],
+          "all": [],
+          "max": []
+        }
+      }
+    ],
+    "1436182": [
+      {
+        "id": "7486472",
+        "project_id": "1436182",
+        "filename": "[64x] Pams HarvestCraft 2 CORE BDCraft - 1.21.zip",
+        "url": "https://edge.forgecdn.net/files/7486/472/%5B64x%5D%20Pams%20HarvestCraft%202%20CORE%20BDCraft%20-%201.21.zip",
+        "page": "https://www.curseforge.com/minecraft/texture-packs/pams-harvestcraft-2-food-core-bdcraft/files/7486472",
+        "resolution": 64,
+        "sha256": "560123ccc7a8682984f1f9bfc60b49a5ae8f463d7efb124a1a67aeee30508b14",
+        "size": 1823514,
+        "profiles": {
+          "standard": [
+            64
+          ],
+          "wide": [
+            64
+          ],
+          "all": [
+            64
+          ],
+          "max": [
+            64
+          ]
+        }
+      },
+      {
+        "id": "7486471",
+        "project_id": "1436182",
+        "filename": "[128x] Pams HarvestCraft 2 CORE BDCraft - 1.21.zip",
+        "url": "https://edge.forgecdn.net/files/7486/471/%5B128x%5D%20Pams%20HarvestCraft%202%20CORE%20BDCraft%20-%201.21.zip",
+        "page": "https://www.curseforge.com/minecraft/texture-packs/pams-harvestcraft-2-food-core-bdcraft/files/7486471",
+        "resolution": 128,
+        "sha256": "bc3bc4f4456dc4bca238b9452a9ba30e42f654848d5999c41e554383a7ac2bbe",
+        "size": 2180927,
+        "profiles": {
+          "standard": [
+            128
+          ],
+          "wide": [
+            128
+          ],
+          "all": [
+            128
+          ],
+          "max": [
+            128
+          ]
+        }
+      }
+    ],
+    "1436187": [
+      {
+        "id": "7486485",
+        "project_id": "1436187",
+        "filename": "[64x] Pams HarvestCraft 2 CROPS BDCraft - 1.21.zip",
+        "url": "https://edge.forgecdn.net/files/7486/485/%5B64x%5D%20Pams%20HarvestCraft%202%20CROPS%20BDCraft%20-%201.21.zip",
+        "page": "https://www.curseforge.com/minecraft/texture-packs/pams-crops-bdcraft/files/7486485",
+        "resolution": 64,
+        "sha256": "d80598adcccc9af7a1b2742064fab918ff0ba1d335fb1cf438c07a2e706855be",
+        "size": 3767263,
+        "profiles": {
+          "standard": [],
+          "wide": [],
+          "all": [],
+          "max": []
+        }
+      },
+      {
+        "id": "7486484",
+        "project_id": "1436187",
+        "filename": "[128x] Pams HarvestCraft 2 CROPS BDCraft - 1.21.zip",
+        "url": "https://edge.forgecdn.net/files/7486/484/%5B128x%5D%20Pams%20HarvestCraft%202%20CROPS%20BDCraft%20-%201.21.zip",
+        "page": "https://www.curseforge.com/minecraft/texture-packs/pams-crops-bdcraft/files/7486484",
+        "resolution": 128,
+        "sha256": "5d6a62d5197b24a271cc924db2d64289a639b10d28bc1c109d1b6d1e8f047ce7",
+        "size": 4237012,
+        "profiles": {
+          "standard": [],
+          "wide": [],
+          "all": [],
+          "max": []
+        }
+      }
+    ],
+    "1436189": [
+      {
+        "id": "7486497",
+        "project_id": "1436189",
+        "filename": "[64x] Pams HarvestCraft 2 TREES BDCraft - 1.21.zip",
+        "url": "https://edge.forgecdn.net/files/7486/497/%5B64x%5D%20Pams%20HarvestCraft%202%20TREES%20BDCraft%20-%201.21.zip",
+        "page": "https://www.curseforge.com/minecraft/texture-packs/pams-trees-bdcraft/files/7486497",
+        "resolution": 64,
+        "sha256": "bbfa002a1bb3564a314c5e8689aa244398a29a8cc4f9924c06e0046ca7ce45d0",
+        "size": 1734820,
+        "profiles": {
+          "standard": [],
+          "wide": [],
+          "all": [],
+          "max": []
+        }
+      },
+      {
+        "id": "7486496",
+        "project_id": "1436189",
+        "filename": "[128x] Pams HarvestCraft 2 TREES BDCraft - 1.21.zip",
+        "url": "https://edge.forgecdn.net/files/7486/496/%5B128x%5D%20Pams%20HarvestCraft%202%20TREES%20BDCraft%20-%201.21.zip",
+        "page": "https://www.curseforge.com/minecraft/texture-packs/pams-trees-bdcraft/files/7486496",
+        "resolution": 128,
+        "sha256": "d50d0c160b7f26a8d94ccce34003f8a4a394cf39d086849f5c7e131f8c040a78",
+        "size": 2106559,
+        "profiles": {
+          "standard": [],
+          "wide": [],
+          "all": [],
+          "max": []
+        }
+      }
+    ],
+    "1443861": [
+      {
+        "id": "7523221",
+        "project_id": "1443861",
+        "filename": "[64x] Tools Complement BDCraft - 1.20.zip",
+        "url": "https://edge.forgecdn.net/files/7523/221/%5B64x%5D%20Tools%20Complement%20BDCraft%20-%201.20.zip",
+        "page": "https://www.curseforge.com/minecraft/texture-packs/tools-complement-bdcraft/files/7523221",
+        "resolution": 64,
+        "sha256": "5e293f9731447903275dcb019d6b33a69fbb860ad892fff4903e56aba12ced06",
+        "size": 352914,
+        "profiles": {
+          "standard": [],
+          "wide": [
+            64
+          ],
+          "all": [
+            64
+          ],
+          "max": [
+            64
+          ]
+        }
+      },
+      {
+        "id": "7523220",
+        "project_id": "1443861",
+        "filename": "[128x] Tools Complement BDCraft - 1.20.zip",
+        "url": "https://edge.forgecdn.net/files/7523/220/%5B128x%5D%20Tools%20Complement%20BDCraft%20-%201.20.zip",
+        "page": "https://www.curseforge.com/minecraft/texture-packs/tools-complement-bdcraft/files/7523220",
+        "resolution": 128,
+        "sha256": "a572f1ec9e47fb26e7ddaec89799370a3aade1a7f947afbd17d0dc49588f81d2",
+        "size": 609936,
+        "profiles": {
+          "standard": [],
+          "wide": [
+            128
+          ],
+          "all": [
+            128
+          ],
+          "max": [
+            128
+          ]
+        }
+      }
+    ],
+    "1460912": [
+      {
+        "id": "7616544",
+        "project_id": "1460912",
+        "filename": "[64x] Advanced Netherite BDCraft - 1.20-1.21.zip",
+        "url": "https://edge.forgecdn.net/files/7616/544/%5B64x%5D%20Advanced%20Netherite%20BDCraft%20-%201.20-1.21.zip",
+        "page": "https://www.curseforge.com/minecraft/texture-packs/advanced-netherite-bdcraft/files/7616544",
+        "resolution": 64,
+        "sha256": "9e7ac18a0ce057056fd68e094964cd20f8b9cdaa15a043b029b8b2dddf449896",
+        "size": 364465,
+        "profiles": {
+          "standard": [],
+          "wide": [],
+          "all": [],
+          "max": []
+        }
+      },
+      {
+        "id": "7616541",
+        "project_id": "1460912",
+        "filename": "[128x] Advanced Netherite BDCraft - 1.20-1.21.zip",
+        "url": "https://edge.forgecdn.net/files/7616/541/%5B128x%5D%20Advanced%20Netherite%20BDCraft%20-%201.20-1.21.zip",
+        "page": "https://www.curseforge.com/minecraft/texture-packs/advanced-netherite-bdcraft/files/7616541",
+        "resolution": 128,
+        "sha256": "911135a7314ec2fdf7c2c64c599f7b22cfc45e4e257c8fe460cbe45a3d0f3efa",
+        "size": 674055,
+        "profiles": {
+          "standard": [],
+          "wide": [],
+          "all": [],
+          "max": []
+        }
+      }
+    ],
+    "1582765": [
+      {
+        "id": "8291088",
+        "project_id": "1582765",
+        "filename": "[64x] Autumnity BDCraft - 1.20-1.21.zip",
+        "url": "https://edge.forgecdn.net/files/8291/88/%5B64x%5D%20Autumnity%20BDCraft%20-%201.20-1.21.zip",
+        "page": "https://www.curseforge.com/minecraft/texture-packs/autumnity-bdcraft/files/8291088",
+        "resolution": 64,
+        "sha256": "feb19fda9b96bf6f8873b4230439a5d99e341a44bbbc5a863284af94ccf772d6",
+        "size": 1506203,
+        "profiles": {
+          "standard": [
+            64
+          ],
+          "wide": [
+            64
+          ],
+          "all": [
+            64
+          ],
+          "max": [
+            64
+          ]
+        }
+      },
+      {
+        "id": "8291087",
+        "project_id": "1582765",
+        "filename": "[128x] Autumnity BDCraft - 1.20-1.21.zip",
+        "url": "https://edge.forgecdn.net/files/8291/87/%5B128x%5D%20Autumnity%20BDCraft%20-%201.20-1.21.zip",
+        "page": "https://www.curseforge.com/minecraft/texture-packs/autumnity-bdcraft/files/8291087",
+        "resolution": 128,
+        "sha256": "cb3a8c64fbb39752042ca6f7933540e3ff59c6c0e413ba6b71f17d05439d7b61",
+        "size": 2523388,
+        "profiles": {
+          "standard": [
+            128
+          ],
+          "wide": [
+            128
+          ],
+          "all": [
+            128
+          ],
+          "max": [
+            128
+          ]
+        }
+      }
+    ],
+    "1736051": [
+      {
+        "id": "9113943",
+        "project_id": "1736051",
+        "filename": "[64x] Amendments BDCraft - 1.21.zip",
+        "url": "https://edge.forgecdn.net/files/9113/943/%5B64x%5D%20Amendments%20BDCraft%20-%201.21.zip",
+        "page": "https://www.curseforge.com/minecraft/texture-packs/amendments-bdcraft/files/9113943",
+        "resolution": 64,
+        "sha256": "5d0c66ad010c4b2cca0dc43485cfebec5bc79fb91e758df72a77517bb50ac80a",
+        "size": 2237960,
+        "profiles": {
+          "standard": [],
+          "wide": [],
+          "all": [],
+          "max": []
+        }
+      }
+    ],
+    "1753938": [
+      {
+        "id": "9254079",
+        "project_id": "1753938",
+        "filename": "[64x] Ars Energistique BDCraft - 1.21.zip",
+        "url": "https://edge.forgecdn.net/files/9254/79/%5B64x%5D%20Ars%20Energistique%20BDCraft%20-%201.21.zip",
+        "page": "https://www.curseforge.com/minecraft/texture-packs/ars-energistique-bdcraft/files/9254079",
+        "resolution": 64,
+        "sha256": "189d9aa41886511e54073f6a7ac47e9b183ddde22dd4a6376f0a7e151bef6857",
+        "size": 103318,
+        "profiles": {
+          "standard": [
+            64
+          ],
+          "wide": [
+            64
+          ],
+          "all": [
+            64
+          ],
+          "max": [
+            64
+          ]
+        }
+      },
+      {
+        "id": "9254078",
+        "project_id": "1753938",
+        "filename": "[128x] Ars Energistique BDCraft - 1.21.zip",
+        "url": "https://edge.forgecdn.net/files/9254/78/%5B128x%5D%20Ars%20Energistique%20BDCraft%20-%201.21.zip",
+        "page": "https://www.curseforge.com/minecraft/texture-packs/ars-energistique-bdcraft/files/9254078",
+        "resolution": 128,
+        "sha256": "f7fcf7cfc8cf5c3672f79f2dc812f054edcc70531dcffca5394cf38c4e636d59",
+        "size": 157536,
+        "profiles": {
+          "standard": [
+            128
+          ],
+          "wide": [
+            128
+          ],
+          "all": [
+            128
+          ],
+          "max": [
+            128
+          ]
+        }
+      }
+    ],
+    "1770359": [
+      {
+        "id": "9350902",
+        "project_id": "1770359",
+        "filename": "[64x] Ars Hex Unity BDCraft - 1.21.zip",
+        "url": "https://edge.forgecdn.net/files/9350/902/%5B64x%5D%20Ars%20Hex%20Unity%20BDCraft%20-%201.21.zip",
+        "page": "https://www.curseforge.com/minecraft/texture-packs/ars-hex-unity-bdcraft/files/9350902",
+        "resolution": 64,
+        "sha256": "8f6cbc048a2415eb8404d6d1ee11b9e413c942600e5c9517e163ac420c269fcd",
+        "size": 188188,
+        "profiles": {
+          "standard": [],
+          "wide": [],
+          "all": [],
+          "max": []
+        }
+      },
+      {
+        "id": "9350898",
+        "project_id": "1770359",
+        "filename": "[128x] Ars Hex Unity BDCraft - 1.21.zip",
+        "url": "https://edge.forgecdn.net/files/9350/898/%5B128x%5D%20Ars%20Hex%20Unity%20BDCraft%20-%201.21.zip",
+        "page": "https://www.curseforge.com/minecraft/texture-packs/ars-hex-unity-bdcraft/files/9350898",
+        "resolution": 128,
+        "sha256": "a6a5edd41b00f339efd3c682008e53fb11d06c2513e4b341cd530e05b8f0d492",
+        "size": 285454,
+        "profiles": {
+          "standard": [],
+          "wide": [],
+          "all": [],
+          "max": []
+        }
+      }
+    ]
+  },
+  "extended_donors": [
+    {
+      "filename": "[64x] Sphax Garden of Glass (Questbook Edition) MC1.12.2.zip",
+      "id": "gh-45ae3996e5b7b7e7",
+      "resolution": 64,
+      "url": "https://raw.githubusercontent.com/MelanX/SphaxPacks/8cf3374034c7f71fb7869f7d8973475d0188d2cf/modpacks/gog-questbook-edition/1.12/%5B64x%5D%20Sphax%20Garden%20of%20Glass%20%28Questbook%20Edition%29%20MC1.12.2.zip",
+      "page": "https://github.com/MelanX/SphaxPacks/blob/8cf3374034c7f71fb7869f7d8973475d0188d2cf/modpacks/gog-questbook-edition/1.12/%5B64x%5D%20Sphax%20Garden%20of%20Glass%20%28Questbook%20Edition%29%20MC1.12.2.zip",
+      "size": 26150523,
+      "sha256": "21903d9ae9366e27dabfdfe375a8a0488db3beffafc850beb4b2e784aef61991",
+      "profiles": [
+        64,
+        128
+      ],
+      "sheet_pack": true
+    },
+    {
+      "filename": "modonomicon-64.zip",
+      "id": "forum-9586-modonomicon-64",
+      "resolution": 64,
+      "url": "https://drive.google.com/uc?export=download&id=1GQWP1W8IDAMXxaGpiD3DiGA2k7mVT6Kb",
+      "size": 207105,
+      "sha256": "df2dd667d1820330f8f5b1d4269f2801d0cfd3f97d6e24f1eb1ddb868e04ef84",
+      "page": "https://bdcraft.net/community/viewtopic.php?t=9586",
+      "profiles": [
+        64
+      ]
+    },
+    {
+      "filename": "modonomicon-128.zip",
+      "id": "forum-9586-modonomicon-128",
+      "resolution": 128,
+      "url": "https://drive.google.com/uc?export=download&id=1KyJzQfawK-bl5YVFeiVBxrYhUubceAwU",
+      "size": 221236,
+      "sha256": "0bf4956f5a869f81aa2d61c27d2befe7eb6a43dbbbf7e8cd60361a91803cbc53",
+      "page": "https://bdcraft.net/community/viewtopic.php?t=9586",
+      "profiles": [
+        128
+      ]
+    },
+    {
+      "filename": "structurize-64.zip",
+      "id": "forum-8421-structurize-64",
+      "resolution": 64,
+      "url": "https://drive.google.com/uc?export=download&id=1oS60yO5oMLpbn3S-5TzNZRaLSIv9eRNN",
+      "size": 313111,
+      "sha256": "7a21ba27fb1721c84eb931dae094d9dc027c73ce67cfab09dd49e61d4e79eacd",
+      "page": "https://bdcraft.net/community/viewtopic.php?t=8421",
+      "profiles": [
+        64
+      ]
+    },
+    {
+      "filename": "artifacts-512.zip",
+      "id": "forum-9695-artifacts-512",
+      "resolution": 512,
+      "url": "https://drive.google.com/uc?export=download&id=1t1GwWe2CGYcZx6P_KIeKB2WOKn0IVwHq",
+      "size": 318296,
+      "sha256": "8add66f05e30256ce36b052bcc41c5d81a4828a26496f7aa77cda209eb6c3511",
+      "page": "https://bdcraft.net/community/viewtopic.php?t=9695",
+      "profiles": [
+        64,
+        128
+      ]
+    },
+    {
+      "filename": "structurize-128.zip",
+      "id": "forum-8421-structurize-128",
+      "resolution": 128,
+      "url": "https://drive.google.com/uc?export=download&id=1wdXS0AJ1ABVu-oMkIPppv9J6pCUm6BDl",
+      "size": 391070,
+      "sha256": "5368c0c2d8bd2bb036bb746b0e0e698d6f542edf6be8c7244a61c42e7d11ef5e",
+      "page": "https://bdcraft.net/community/viewtopic.php?t=8421",
+      "profiles": [
+        128
+      ]
+    },
+    {
+      "filename": "MalisisDoors-MC1.7.10_V1.10-64x.zip",
+      "id": "gh-8ecefc30785b0fa8",
+      "resolution": 64,
+      "url": "https://raw.githubusercontent.com/maxiride/S4_SphaxPack/f9294c86d0833639c590838aeafc62a519508ad1/Patches/64x/MalisisDoors-MC1.7.10_V1.10-64x.zip",
+      "page": "https://github.com/maxiride/S4_SphaxPack/blob/f9294c86d0833639c590838aeafc62a519508ad1/Patches/64x/MalisisDoors-MC1.7.10_V1.10-64x.zip",
+      "size": 1123709,
+      "sha256": "52d1469c143ab9cb11615f380a84f59d9d8bfe2df10de1ef949f5721e21d95b6",
+      "profiles": [
+        64,
+        128
+      ]
+    },
+    {
+      "filename": "dyenamicsfriends-64.zip",
+      "id": "forum-9642-dyenamicsfriends-64",
+      "resolution": 64,
+      "url": "https://drive.google.com/uc?export=download&id=1IvuOHX3ZdFO8jnN2igZixdtxMfti6FiO",
+      "size": 1386582,
+      "sha256": "f86a84877ea38e1cf3fa0971770532667f3a655cf93fedd5678455202b217ef2",
+      "page": "https://bdcraft.net/community/viewtopic.php?t=9642",
+      "profiles": [
+        64
+      ]
+    },
+    {
+      "id": "9113943",
+      "project_id": "1736051",
+      "filename": "[64x] Amendments BDCraft - 1.21.zip",
+      "url": "https://edge.forgecdn.net/files/9113/943/%5B64x%5D%20Amendments%20BDCraft%20-%201.21.zip",
+      "page": "https://www.curseforge.com/minecraft/texture-packs/amendments-bdcraft/files/9113943",
+      "resolution": 64,
+      "sha256": "5d0c66ad010c4b2cca0dc43485cfebec5bc79fb91e758df72a77517bb50ac80a",
+      "size": 2237960,
+      "profiles": [
+        64,
+        128
+      ]
+    },
+    {
+      "filename": "evilcraft-64.zip",
+      "id": "forum-2035-evilcraft-64",
+      "resolution": 64,
+      "url": "https://drive.google.com/uc?export=download&id=17P6fl9SFHJcILrHYA0iRrca4PienESzc",
+      "size": 2340125,
+      "sha256": "ddeeb0192cf4fd3664bbcdac6569e8a91b3e9ad6e876cf3e8d3e6449d51174d6",
+      "page": "https://bdcraft.net/community/viewtopic.php?t=2035",
+      "profiles": [
+        64
+      ]
+    },
+    {
+      "filename": "Sphax_AppliedEnergistics2_rv2_64x.zip",
+      "id": "gh-7694ca353abe31a9",
+      "resolution": 64,
+      "url": "https://raw.githubusercontent.com/maxiride/S4_SphaxPack/f9294c86d0833639c590838aeafc62a519508ad1/Patches/64x/Sphax_AppliedEnergistics2_rv2_64x.zip",
+      "page": "https://github.com/maxiride/S4_SphaxPack/blob/f9294c86d0833639c590838aeafc62a519508ad1/Patches/64x/Sphax_AppliedEnergistics2_rv2_64x.zip",
+      "size": 2411948,
+      "sha256": "e52084cafff6324f6fc0edf5363f50fc03dea30a78f895352b60081f2efa1071",
+      "profiles": [
+        64,
+        128
+      ]
+    },
+    {
+      "id": "6019071",
+      "filename": "[64x] Farmers Delight BDCraft - 1.21.zip",
+      "resolution": 64,
+      "release_priority": 1,
+      "legacy": false,
+      "size": 2538069,
+      "sha256": "c5a256ebffc766cd67fb27ad280b01215664fd8bc3eaaccdd9b238dcde4edb7b",
+      "url": "https://edge.forgecdn.net/files/6019/71/%5B64x%5D%20Farmers%20Delight%20BDCraft%20-%201.21.zip",
+      "old_bundle_member": "64x/[64x] Farmers Delight BDCraft - 1.21.zip",
+      "profiles": [
+        128
+      ],
+      "compact": true
+    },
+    {
+      "filename": "ExtraUtils-1.1.0k-1.7-64x.zip",
+      "id": "gh-cac37b066a7fff93",
+      "resolution": 64,
+      "url": "https://raw.githubusercontent.com/maxiride/S4_SphaxPack/f9294c86d0833639c590838aeafc62a519508ad1/Patches/64x/ExtraUtils-1.1.0k-1.7-64x.zip",
+      "page": "https://github.com/maxiride/S4_SphaxPack/blob/f9294c86d0833639c590838aeafc62a519508ad1/Patches/64x/ExtraUtils-1.1.0k-1.7-64x.zip",
+      "size": 2654605,
+      "sha256": "715e88c48f09a278d5e6be4a838fcc67ed246fc4a0ab78dcdbd772bf781bd44b",
+      "profiles": [
+        64,
+        128
+      ]
+    },
+    {
+      "filename": "[64x] Sphax Botania MC1.16.4-410.zip",
+      "id": "gh-5bc2aaac9b56a4d7",
+      "resolution": 64,
+      "url": "https://raw.githubusercontent.com/MelanX/SphaxPacks/8cf3374034c7f71fb7869f7d8973475d0188d2cf/mods/botania/1.16/zip/%5B64x%5D%20Sphax%20Botania%20MC1.16.4-410.zip",
+      "page": "https://github.com/MelanX/SphaxPacks/blob/8cf3374034c7f71fb7869f7d8973475d0188d2cf/mods/botania/1.16/zip/%5B64x%5D%20Sphax%20Botania%20MC1.16.4-410.zip",
+      "size": 3382296,
+      "sha256": "a5f8d2c504d351a2ff5a393827be4659894d7f5ce2f54f28ba17790dbc47c3c0",
+      "profiles": [
+        64,
+        128
+      ]
+    },
+    {
+      "filename": "Sphax_64x_Buildcraft_Ver7.1.13.zip",
+      "id": "gh-68d5eaa256d8ecc4",
+      "resolution": 64,
+      "url": "https://raw.githubusercontent.com/maxiride/S4_SphaxPack/f9294c86d0833639c590838aeafc62a519508ad1/Patches/64x/Sphax_64x_Buildcraft_Ver7.1.13.zip",
+      "page": "https://github.com/maxiride/S4_SphaxPack/blob/f9294c86d0833639c590838aeafc62a519508ad1/Patches/64x/Sphax_64x_Buildcraft_Ver7.1.13.zip",
+      "size": 3388775,
+      "sha256": "1a3950e0f30cae9a72f5514fe5fa4e173d177d255912ca0938f01ded1f8efc81",
+      "profiles": [
+        64,
+        128
+      ]
+    },
+    {
+      "filename": "Sphax64x_BOP_Ver2.1.0.960.zip",
+      "id": "gh-30ff66854bf0ef60",
+      "resolution": 64,
+      "url": "https://raw.githubusercontent.com/maxiride/S4_SphaxPack/f9294c86d0833639c590838aeafc62a519508ad1/Patches/64x/Sphax64x_BOP_Ver2.1.0.960.zip",
+      "page": "https://github.com/maxiride/S4_SphaxPack/blob/f9294c86d0833639c590838aeafc62a519508ad1/Patches/64x/Sphax64x_BOP_Ver2.1.0.960.zip",
+      "size": 3425786,
+      "sha256": "87897f16f9b4a1b03befff6dfb28f2c589c6bfa7762a2e8a697c9887b7b1d42a",
+      "profiles": [
+        64,
+        128
+      ]
+    },
+    {
+      "filename": "Sphax_BinniesMods_64x.zip",
+      "id": "gh-bb38cd0092df0f4d",
+      "resolution": 64,
+      "url": "https://raw.githubusercontent.com/maxiride/S4_SphaxPack/f9294c86d0833639c590838aeafc62a519508ad1/Patches/64x/Sphax_BinniesMods_64x.zip",
+      "page": "https://github.com/maxiride/S4_SphaxPack/blob/f9294c86d0833639c590838aeafc62a519508ad1/Patches/64x/Sphax_BinniesMods_64x.zip",
+      "size": 3566437,
+      "sha256": "28251960412475d3a1655725747426058d04bc4098663dec6f3af52376c95948",
+      "profiles": [
+        64,
+        128
+      ]
+    },
+    {
+      "filename": "Sphax_Forestry_64x.zip",
+      "id": "gh-d391d675931eef86",
+      "resolution": 64,
+      "url": "https://raw.githubusercontent.com/maxiride/S4_SphaxPack/f9294c86d0833639c590838aeafc62a519508ad1/Patches/64x/Sphax_Forestry_64x.zip",
+      "page": "https://github.com/maxiride/S4_SphaxPack/blob/f9294c86d0833639c590838aeafc62a519508ad1/Patches/64x/Sphax_Forestry_64x.zip",
+      "size": 3882049,
+      "sha256": "9b45bee3d54865a5159686727bd14e3d5644dfb69744487aef5c7cc66028d555",
+      "profiles": [
+        64,
+        128
+      ]
+    },
+    {
+      "filename": "evilcraft-128.zip",
+      "id": "forum-2035-evilcraft-128",
+      "resolution": 128,
+      "url": "https://drive.google.com/uc?export=download&id=1NnLWfOqKrvgCnTU7OGDYsVvo7C8IZpJX",
+      "size": 3894730,
+      "sha256": "26b2b609789ae8ea8a3281a5fcf9cf879f880d2f4cdbf7cd23407328c8a4bd96",
+      "page": "https://bdcraft.net/community/viewtopic.php?t=2035",
+      "profiles": [
+        128
+      ]
+    },
+    {
+      "filename": "BiblioCraft_MC1.7.x-64x.zip",
+      "id": "gh-fb33857913285c2f",
+      "resolution": 64,
+      "url": "https://raw.githubusercontent.com/maxiride/S4_SphaxPack/f9294c86d0833639c590838aeafc62a519508ad1/Patches/64x/BiblioCraft_MC1.7.x-64x.zip",
+      "page": "https://github.com/maxiride/S4_SphaxPack/blob/f9294c86d0833639c590838aeafc62a519508ad1/Patches/64x/BiblioCraft_MC1.7.x-64x.zip",
+      "size": 4023060,
+      "sha256": "c8838036e022a99e1145166175a416f4ada19196bdb98b38da42217fb2f43b08",
+      "profiles": [
+        64,
+        128
+      ]
+    },
+    {
+      "filename": "Sphax_EnderIO_64x_2.3.0.407_beta.zip",
+      "id": "gh-7c05d41219d2e5d7",
+      "resolution": 64,
+      "url": "https://raw.githubusercontent.com/maxiride/S4_SphaxPack/f9294c86d0833639c590838aeafc62a519508ad1/Patches/64x/Sphax_EnderIO_64x_2.3.0.407_beta.zip",
+      "page": "https://github.com/maxiride/S4_SphaxPack/blob/f9294c86d0833639c590838aeafc62a519508ad1/Patches/64x/Sphax_EnderIO_64x_2.3.0.407_beta.zip",
+      "size": 4281780,
+      "sha256": "0404894d8e891a51f6578fd67470a487c14baa67e3935dd03671a75aabb5ef3c",
+      "profiles": [
+        64,
+        128
+      ]
+    },
+    {
+      "filename": "Sphax_Immersive_Engineering_64x_WIP.zip",
+      "id": "gh-1a81cdaf33971b49",
+      "resolution": 64,
+      "url": "https://raw.githubusercontent.com/maxiride/S4_SphaxPack/f9294c86d0833639c590838aeafc62a519508ad1/Patches/64x/Sphax_Immersive_Engineering_64x_WIP.zip",
+      "page": "https://github.com/maxiride/S4_SphaxPack/blob/f9294c86d0833639c590838aeafc62a519508ad1/Patches/64x/Sphax_Immersive_Engineering_64x_WIP.zip",
+      "size": 4291797,
+      "sha256": "0c7765f8eff4373a02519065ac648b90b0acd5d0d71eb09ed2cd08896e6f8b3a",
+      "profiles": [
+        64
+      ]
+    },
+    {
+      "filename": "Sphax64x_Botania_Ver1.2.131.zip",
+      "id": "gh-ed17ca1555b10e82",
+      "resolution": 64,
+      "url": "https://raw.githubusercontent.com/maxiride/S4_SphaxPack/f9294c86d0833639c590838aeafc62a519508ad1/Patches/64x/Sphax64x_Botania_Ver1.2.131.zip",
+      "page": "https://github.com/maxiride/S4_SphaxPack/blob/f9294c86d0833639c590838aeafc62a519508ad1/Patches/64x/Sphax64x_Botania_Ver1.2.131.zip",
+      "size": 5065456,
+      "sha256": "d32c9907d02e631f1dffd4f55517088424d0c42948669bfd794d894ff0533b1c",
+      "profiles": [
+        64,
+        128
+      ]
+    },
+    {
+      "filename": "Sphax_Chisel_64x.zip",
+      "id": "gh-a12a18283e03dd1b",
+      "resolution": 64,
+      "url": "https://raw.githubusercontent.com/maxiride/S4_SphaxPack/f9294c86d0833639c590838aeafc62a519508ad1/Patches/64x/Sphax_Chisel_64x.zip",
+      "page": "https://github.com/maxiride/S4_SphaxPack/blob/f9294c86d0833639c590838aeafc62a519508ad1/Patches/64x/Sphax_Chisel_64x.zip",
+      "size": 8470699,
+      "sha256": "1b8224770480a5efc0a7a2b0b07a82653415026501c568a70427cd28ab8e517c",
+      "profiles": [
+        64,
+        128
+      ]
+    },
+    {
+      "id": "7462189",
+      "project_id": "1430147",
+      "filename": "SphaxPatch_Blood Magic_MC1.20_64x.zip",
+      "url": "https://edge.forgecdn.net/files/7462/189/SphaxPatch_Blood%20Magic_MC1.20_64x.zip",
+      "page": "https://www.curseforge.com/minecraft/texture-packs/blood-magic-bdcraft/files/7462189",
+      "resolution": 64,
+      "size": 12370769,
+      "sha256": "dee5b0ae9616af5583f4d4daf7db4ae77d56ec9caff2944cd065e3f06a2b7a6a",
+      "profiles": [
+        64,
+        128
+      ]
+    },
+    {
+      "id": "6265988",
+      "filename": "[64x] Create Steam 'n' Rails BDCraft - 1.20.zip",
+      "resolution": 64,
+      "release_priority": 1,
+      "legacy": true,
+      "size": 15255074,
+      "sha256": "b45533c6ba9c91e02747dbc73963ef5cd144c287c5a4f0eb532113aaddd89559",
+      "url": "https://edge.forgecdn.net/files/6265/988/%5B64x%5D%20Create%20Steam%20%27n%27%20Rails%20BDCraft%20-%201.20.zip",
+      "old_bundle_member": "Legacy-MC1.20/64x/[64x] Create Steam 'n' Rails BDCraft - 1.20.zip",
+      "profiles": [
+        128
+      ],
+      "compact": true
+    },
+    {
+      "filename": "[64x] Sphax Sigma MC1.14.4.zip",
+      "id": "gh-748bf176f80d2a3b",
+      "resolution": 64,
+      "url": "https://raw.githubusercontent.com/MelanX/SphaxPacks/8cf3374034c7f71fb7869f7d8973475d0188d2cf/modpacks/sigma/%5B64x%5D%20Sphax%20Sigma%20MC1.14.4.zip",
+      "page": "https://github.com/MelanX/SphaxPacks/blob/8cf3374034c7f71fb7869f7d8973475d0188d2cf/modpacks/sigma/%5B64x%5D%20Sphax%20Sigma%20MC1.14.4.zip",
+      "size": 22624104,
+      "sha256": "36661be0505fa4660594fb9db7a8194ca9ffb6d9774450a0da81116da8262f53",
+      "profiles": [
+        64,
+        128
+      ]
+    },
+    {
+      "filename": "Sphax_TinCon_Ver1.8.6a_64x.zip",
+      "id": "gh-257759f7fb16df20",
+      "resolution": 64,
+      "url": "https://raw.githubusercontent.com/maxiride/S4_SphaxPack/f9294c86d0833639c590838aeafc62a519508ad1/Patches/64x/Sphax_TinCon_Ver1.8.6a_64x.zip",
+      "page": "https://github.com/maxiride/S4_SphaxPack/blob/f9294c86d0833639c590838aeafc62a519508ad1/Patches/64x/Sphax_TinCon_Ver1.8.6a_64x.zip",
+      "size": 23577660,
+      "sha256": "673ac404d24fec7e69450dc6556f9259679892f329742c5581f36132100ea81f",
+      "profiles": [
+        64,
+        128
+      ]
+    },
+    {
+      "id": "7485414",
+      "filename": "[64x] Create 6 BDCraft - 1.21.zip",
+      "resolution": 64,
+      "release_priority": 1,
+      "legacy": false,
+      "size": 36742740,
+      "sha256": "24b17bd21a92fc2fd31d9cd8e70e1594c8011fc8b6b5af041588203fe2510225",
+      "url": "https://edge.forgecdn.net/files/7485/414/%5B64x%5D%20Create%206%20BDCraft%20-%201.21.zip",
+      "old_bundle_member": "64x/[64x] Create 6 BDCraft - 1.21.zip",
+      "profiles": [
+        128
+      ],
+      "compact": true
+    },
+    {
+      "filename": "PureBDcraft  64x MC112 Lite , Tech and Magic.zip",
+      "id": "4965313",
+      "project_id": "951386",
+      "resolution": 64,
+      "page": "https://www.curseforge.com/minecraft/texture-packs/sphax-64x-for-lite-tech-and-magic/files/4965313",
+      "url": "https://edge.forgecdn.net/files/4965/313/PureBDcraft%20%2064x%20MC112%20Lite%20%2C%20Tech%20and%20Magic.zip",
+      "size": 85767537,
+      "sha256": "d509b1a6e7bd2519bcd8c54436cd4828dd334b925edfab4ab22cf8d4e6815930",
+      "profiles": [
+        64,
+        128
+      ]
+    }
+  ]
+}
